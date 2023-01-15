@@ -4,7 +4,7 @@
 
 Image | Name
 --- | ---
-![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/SkeletonWand)
+![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/item_skeletonwand)
 ![](img/draugr_staff_icon.png) | [Draugr Wand](Draugr Wand)
 ![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | [Necromancer Hood](Necromancer Hood)
 ![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | [Spectral Shroud](Spectral Shroud)
