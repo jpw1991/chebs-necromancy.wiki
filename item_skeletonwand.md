@@ -22,33 +22,38 @@ Image | Name | Consumes | Can Wear Armor?
 
 Holding Shift while summoning a skeleton permits it to wear armor or become a mage. Armor dramatically increases the toughness of a skeleton.
 
-Armor| Defence | Consumes
---- | --- | ---
-Leather | 6 | 5 LeatherScraps OR 5 DeerHide
-Bronze | 24 | 1 Bronze
-Iron | 46 | 1 Iron
-Black Metal | 84 | 1 Black Metal
+Armor| Defence | Consumes | Internal IDs
+--- | --- | --- | ---
+Leather | 6 | 5 LeatherScraps OR 5 DeerHide | `ChebGonaz_SkeletonHelmetLeather`, `ArmorLeatherChest`, `ArmorLeatherLegs`
+Bronze | 24 | 1 Bronze | `ChebGonaz_SkeletonHelmetBronze`, `ArmorBronzeChest`, `ArmorBronzeLegs`
+Iron | 46 | 1 Iron | `ChebGonaz_SkeletonHelmetIron`, `ArmorIronhest`, `ArmorIronLegs`
+Black Metal | 84 | 1 Black Metal | `ChebGonaz_SkeletonHelmetBlackIronSkeleton`, `ChebGonaz_ArmorBlackIronChest`, `ChebGonaz_ArmorBlackIronLegs`
+
+Mages always wear the `ChebGonaz_SkeletonMageCirclet` if armored; otherwise nothing.
 
 ### Trivia
 
-- Armor worn by skeletons is the same as worn by players, except for the helmet. Skeleton heads are bigger, so a custom helmet that's slightly larger is worn by them.
+- Armor worn by skeletons is the same as worn by players, except for the helmet. Skeleton heads are bigger, so a custom helmet that's slightly larger is worn by them. The custom helmets internal IDs are:
+
 - Black Metal armor is just iron armor with 2x the defence and darkened.
 - Black Metal armor can be worn by the player.
 
 ## Tiers
 
-Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon | Base Damage
+If you want to raise the skeletons' damage via other mods, use the internal IDs listed below to raise the weapon damage.
+
+Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon (Internal Name) | Base Damage
 --- | --- | --- | --- | ---
-Warrior (3)  | `>= 60` | `20 + NL * modifier` | Custom Draugr Axe | Slash 75, Chop 15
-Warrior (2) | `>= 30` | `20 + NL * modifier` | Skeleton Sword | Slash 50
-Warrior (1) | `< 30`  | `20 + NL * modifier` | Club | Slash 12
-Archer (3) | `>= 75` | `20 + NL * modifier` | Brown Bow | Pierce 40
-Archer (2) | `< 35`  | `20 + NL * modifier` | Blue Bow | Pierce 20
-Archer (1) | `< 30`  | `20 + NL * modifier` | Green Bow | Pierce 10
-Mage (3) | `< 75`  | `20 + NL * modifier` | Fireball III | Blunt 30, Fire 120
-Mage (2) | `< 35`  | `20 + NL * modifier` | Fireball II | Blunt 20, Fire 80
-Mage (1) | `< 30`  | `20 + NL * modifier` | Fireball I | Blunt 10, Fire 40
-Poison (1) | `>= 50` | `100 + NL * modifier` | Poison Mace | Blunt 20, Poison 30
+Warrior (3)  | `>= 60` | `20 + NL * modifier` | Custom Draugr Axe (`ChebGonaz_SkeletonAxe`) | Slash 75, Chop 15
+Warrior (2) | `>= 30` | `20 + NL * modifier` | Skeleton Sword (`skeleton_sword2`) | Slash 50
+Warrior (1) | `< 30`  | `20 + NL * modifier` | Club (`ChebGonaz_SkeletonClub`) | Slash 12
+Archer (3) | `>= 75` | `20 + NL * modifier` | Brown Bow (`skeleton_bow2`) | Pierce 40
+Archer (2) | `< 35`  | `20 + NL * modifier` | Blue Bow (`ChebGonaz_SkeletonBow2`) | Pierce 20
+Archer (1) | `< 30`  | `20 + NL * modifier` | Green Bow (`ChebGonaz_SkeletonBow`) | Pierce 10
+Mage (3) | `< 75`  | `20 + NL * modifier` | Fireball III (`ChebGonaz_SkeletonFireballLevel3`) | Blunt 30, Fire 120
+Mage (2) | `< 35`  | `20 + NL * modifier` | Fireball II (`ChebGonaz_SkeletonFireballLevel2`) | Blunt 20, Fire 80
+Mage (1) | `< 30`  | `20 + NL * modifier` | Fireball I (`ChebGonaz_SkeletonFireballLevel1`) | Blunt 10, Fire 40
+Poison (1) | `>= 50` | `100 + NL * modifier` | Poison Mace (`skeleton_mace`) | Blunt 20, Poison 30
 
 ## Quality
 
