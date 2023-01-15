@@ -16,7 +16,7 @@ Image | Name | Consumes | Can Wear Armor?
 ![](img/warriorskeleton.jpg) | Skeleton Warrior | 3 BoneFragments | Yes
 ![](img/skelearcher.jpg) | Skeleton Archer | 3 BoneFragments  | Yes
 ![](img/mageskele.jpg) | Skeleton Mage | 3 BoneFragments, 1 SurtlingCore  | Yes
-![](img/poisonskeleton.jpg) | Poison Skeleton | 3 BoneFragments  | No
+![](img/poisonskeleton.jpg) | Poison Skeleton | 3 BoneFragments, 1 Guck  | No
 
 ## Armor
 
