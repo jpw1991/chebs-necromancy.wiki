@@ -4,19 +4,19 @@
 
 Image | Name
 --- | ---
-![](img/skeleton_staff_icon.png) | [Skeleton Wand](item_skeletonwand.md)
-![](img/draugr_staff_icon.png) | [Draugr Wand](item_draugrwand.md)
-![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | [Necromancer Hood](item_necromancerhood.md)
-![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | [Spectral Shroud](item_spectralshroud.md)
+![](img/skeleton_staff_icon.png) | [Skeleton Wand](Skeleton Wand)
+![](img/draugr_staff_icon.png) | [Draugr Wand](Draugr Wand)
+![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | [Necromancer Hood](Necromancer Hood)
+![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | [Spectral Shroud](Spectral Shroud)
 
 ## Structures
 
 Image | Name
 --- | ---
-![](img/chebgonaz_batpylon_icon.png) | [Bat Beacon](piece_batbeacon.md)
-![](img/chebgonaz_neckrogathererpylon_icon.png) | [Neckro Gatherer Pylon](piece_neckropylon.md)
-![](img/chebgonaz_refuelerpylon_icon.png) | [Refueler Pylon](piece_refueler.md)
-![](img/chebgonaz_spiritpylon_icon.png) | [Spirit Pylon](piece_spiritpylon.md)
+![](img/chebgonaz_batpylon_icon.png) | [Bat Beacon](Bat Beacon)
+![](img/chebgonaz_neckrogathererpylon_icon.png) | [Neckro Gatherer Pylon](Neckro Gatherer Pylon)
+![](img/chebgonaz_refuelerpylon_icon.png) | [Refueler Pylon](Refueler Pylon)
+![](img/chebgonaz_spiritpylon_icon.png) | [Spirit Pylon](Spirit Pylon)
 
 ## Creatures
 
