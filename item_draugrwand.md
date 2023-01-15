@@ -34,10 +34,12 @@ It checks and consumes the first one it finds in the following order - so low qu
 
 ## Tiers
 
-Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon | Base Damage
+If you want to raise the draugr' damage via other mods, use the internal IDs listed below to raise the weapon damage.
+
+Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon (Internal ID) | Base Damage
 --- | --- | --- | --- | ---
-Warrior (1) | `>= 0`  | `100 + NL * modifier` | Draugr Axe | Slash 48, Chop 15
-Archer (1) | `>= 0` | `100 + NL * modifier` | Draugr Bow | Pierce 48
+Warrior (1) | `>= 0`  | `100 + NL * modifier` | Draugr Axe (`draugr_axe`) | Slash 48, Chop 15
+Archer (1) | `>= 0` | `100 + NL * modifier` | Draugr Bow (`draugr_bow`) | Pierce 48
 
 ## Quality
 
