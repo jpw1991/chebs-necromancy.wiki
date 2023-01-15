@@ -1,0 +1,51 @@
+# Draugr Wand
+
+Image | Name | Made at | Internal Name
+--- | --- | --- | ---
+![](img/draugr_staff_icon.png) | Draugr Wand | Forge | `ChebGonaz_DraugrWand`
+
+**Requires**
+
+- 5 ElderBark
+- 5 FineWood
+- 5 Bronze
+- 1 TrophyDraugr
+
+**Creates**
+
+Image | Name | Consumes
+--- | --- | ---
+![](img/draugrwarrior.jpg) | [Draugr Warrior](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
+![](img/draugrarcher.jpg) | [Draugr Archer](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
+
+**Meat**
+
+It checks and consumes the first one it finds in the following order - so low quality meats are preferred to high quality:
+
+- Boar Meat
+- Neck Tail
+- Deer Meat
+- Lox Meat
+- Wolf Meat
+- Serpent Meat
+- Chicken Meat
+- Hare meat
+- Seeker Meat
+
+## Tiers
+
+Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon | Base Damage
+--- | --- | --- | --- | ---
+Warrior (1) | `>= 0`  | `100 + NL * modifier` | Draugr Axe | Slash 48, Chop 15
+Archer (1) | `>= 0` | `100 + NL * modifier` | Draugr Bow | Pierce 48
+
+## Quality
+
+Quality improves minions overall, gives them stars, and increases their attack speed.
+
+Necromancy Level (NL) | Quality
+--- | ---
+`>= 70` | 3 (two stars)
+`>= 35` | 2 (one star)
+`< 35` | 1 (no stars)
+
