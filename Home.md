@@ -1,4 +1,4 @@
-# Welcome to the Friendly-Skeleton-Wand wiki!
+# Welcome to the Cheb's Necromancy wiki!
 
 ## Items
 
