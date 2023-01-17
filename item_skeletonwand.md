@@ -1,5 +1,7 @@
 # Skeleton Wand
 
+Skeletons are versatile and require only bones to make. They are resistant to piercing damage but have lower HP than Draugr do and are weak to blunt damage.
+
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
 ![](img/skeleton_staff_icon.png) | Skeleton Wand | Workbench | `ChebGonaz_SkeletonWand`
