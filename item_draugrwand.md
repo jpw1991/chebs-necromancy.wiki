@@ -1,6 +1,6 @@
 # Draugr Wand
 
-Draugr are tough. They have a lot of HP and only fear fire. But they are no more vulnerable to flame than any other undead is.
+Draugr are tough. They have a lot of HP and only fear nothing. They're even resistant to fire which will so easily destroy a skeleton. But they require flesh as well as bones to craft, as well as a decent level of Necromancy proficiency.
 
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
