@@ -1,5 +1,7 @@
 # Draugr Wand
 
+Draugr are tough. They have a lot of HP and only fear fire. But they are no more vulnerable to flame than any other undead is.
+
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
 ![](img/draugr_staff_icon.png) | Draugr Wand | Forge | `ChebGonaz_DraugrWand`
