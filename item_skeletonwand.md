@@ -18,7 +18,7 @@ Image | Name | Consumes | Can Wear Armor?
 ![](img/warriorskeleton.jpg) | Skeleton Warrior | 3 BoneFragments | Yes
 ![](img/skelearcher.jpg) | Skeleton Archer | 3 BoneFragments  | Yes
 ![](img/mageskele.jpg) | Skeleton Mage | 3 BoneFragments, 1 SurtlingCore  | Yes
-![](img/poisonskeleton.jpg) | Poison Skeleton | 3 BoneFragments, 1 Guck  | No
+![](img/poisonskeleton.jpg) | Poison Skeleton | 3 BoneFragments, 1 Guck  | Yes
 
 ## Armor
 
@@ -55,7 +55,9 @@ Archer (1) | `< 30`  | `20 + NL * modifier` | Green Bow (`ChebGonaz_SkeletonBow`
 Mage (3) | `< 75`  | `20 + NL * modifier` | Fireball III (`ChebGonaz_SkeletonFireballLevel3`) | Blunt 30, Fire 120
 Mage (2) | `< 35`  | `20 + NL * modifier` | Fireball II (`ChebGonaz_SkeletonFireballLevel2`) | Blunt 20, Fire 80
 Mage (1) | `< 30`  | `20 + NL * modifier` | Fireball I (`ChebGonaz_SkeletonFireballLevel1`) | Blunt 10, Fire 40
-Poison (1) | `>= 50` | `100 + NL * modifier` | Poison Mace (`skeleton_mace`) | Blunt 20, Poison 30
+Poison (3) | `>= 85` | `100 + NL * modifier` | Poison Mace (`ChebGonaz_SkeletonMace3`) | Blunt 80, Poison 50
+Poison (2) | `>= 65` | `100 + NL * modifier` | Poison Mace (`ChebGonaz_SkeletonMace2`) | Blunt 40, Poison 40
+Poison (1) | `>= 50` | `100 + NL * modifier` | Poison Mace (`ChebGonaz_SkeletonMace`) | Blunt 20, Poison 30
 
 ## Quality
 

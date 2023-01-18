@@ -1,5 +1,7 @@
 # Welcome to the Cheb's Necromancy wiki!
 
+Documentation for version 1.6.0.
+
 ## Items
 
 Image | Name
@@ -20,15 +22,15 @@ Image | Name
 
 ## Creatures
 
-Image | Name
---- | ---
-![](img/warriorskeleton.jpg) | Skeleton Warrior
-![](img/skelearcher.jpg) | Skeleton Archer
-![](img/mageskele.jpg) | Skeleton Mage
-![](img/poisonskeleton.jpg) | Poison Skeleton
-![](img/guardianwraith.jpg) | Guardian Wraith
-![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost
-![](img/neckro.jpg) | Neckro Gatherer
-![](img/bat.jpg) | Bat
-![](img/draugrwarrior.jpg) | Draugr Warrior
-![](img/draugrarcher.jpg) | Draugr Archer
+Image | Name | Internal ID
+--- | --- | ---
+![](img/warriorskeleton.jpg) | Skeleton Warrior | `ChebGonaz_SkeletonWarrior`, `ChebGonaz_SkeletonWarriorTier2`, `ChebGonaz_SkeletonWarriorTier3`
+![](img/skelearcher.jpg) | Skeleton Archer | `ChebGonaz_SkeletonArcher`, `ChebGonaz_SkeletonArcherTier2`, `ChebGonaz_SkeletonArcherTier3`
+![](img/mageskele.jpg) | Skeleton Mage | `ChebGonaz_SkeletonMage`, `ChebGonaz_SkeletonMageTier2`, `ChebGonaz_SkeletonMageTier3`
+![](img/poisonskeleton.jpg) | Poison Skeleton | `ChebGonaz_PoisonSkeleton`, `ChebGonaz_PoisonSkeleton2`, `ChebGonaz_PoisonSkeleton3`
+![](img/guardianwraith.jpg) | Guardian Wraith | `ChebGonaz_Wraith`
+![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost | `ChebGonaz_SpiritPylonGhost`
+![](img/neckro.jpg) | Neckro Gatherer | `ChebGonaz_NeckroGatherer`
+![](img/bat.jpg) | Bat | `ChebGonaz_Bat`
+![](img/draugrwarrior.jpg) | Draugr Warrior | `ChebGonaz_DraugrWarrior`
+![](img/draugrarcher.jpg) | Draugr Archer | `ChebGonaz_DraugrArcher`
