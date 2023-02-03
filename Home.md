@@ -6,7 +6,7 @@ Documentation for version 1.6.0.
 
 From | To | Help
 --- | --- | ---
-1.6.0 | 1.7.0 | [Guide](wiki/UpgradeGuide/Upgrade_1.6.0_to_1.7.0)
+1.6.0 | 1.7.0 | [Guide](wiki/Upgrade_1.6.0_to_1.7.0)
 
 ## Items
 
