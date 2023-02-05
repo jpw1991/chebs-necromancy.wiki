@@ -27,3 +27,13 @@ The command will:
 - Store the owner's current Necromancy level for scaling purposes.
 
 The command isn't perfect but it's at least a way for people to make their 1.6.0 minions 1.7.0 compatible.
+
+### Please Try the Following
+
+* **Make sure you have 1.7.1 or greater**
+* Reset minion ownership: `chebgonaz_setminionownership player 1000`
+* Then the owner player should tell them all to follow and then wait a few times to refresh them.
+* They might be good. It seemed ok when I tried it.
+* Alternatively, you can just kill them all: `chebgonaz_killallminions f`
+
+Those steps should un-bug the old minions.
