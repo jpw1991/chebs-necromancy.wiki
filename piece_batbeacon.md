@@ -3,6 +3,7 @@
 Image | Name | Made with | Internal Name
 --- | --- | --- | ---
 ![](img/chebgonaz_batpylon_icon.png) | Bat Beacon | Hammer | `ChebGonaz_BatBeacon`
+![](img/bat_lantern_pole.png) | Bat Lantern | Hammer | `ChebGonaz_BatLantern`
 
 **Requires**
 
