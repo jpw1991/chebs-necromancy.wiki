@@ -13,4 +13,13 @@ Image | Name | Made with | Internal Name
 
 ## Description
 
-The Refueler Pylon is a utility structure that distributes coal and ore to your nearby smelters and wood to your nearby kilns. Activate it with E as you would any container, put the wood/ore/coal inside and watch it work its magic.
+The Refueler Pylon is a utility structure that distributes resources so you don't have to. It will:
+
+- Load nearby Smelters with ores and coal
+- Load nearby Kilns with wood
+- Load wood, resin, etc. into torches and fireplaces
+- Cook food and also remove the cooked food so it doesn't burn
+
+Activate it with E as you would any container, put the resources inside and watch it work its magic.
+
+
