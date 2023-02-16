@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 1.8.1.
+Documentation for version 1.8.3.
 
 ## Upgrade Guide
 
@@ -41,4 +41,4 @@ Image | Name | Internal ID
 ![](img/bat.jpg) | Bat | `ChebGonaz_Bat`
 ![](img/draugrwarrior.jpg) | Draugr Warrior | `ChebGonaz_DraugrWarrior`
 ![](img/draugrarcher.jpg) | Draugr Archer | `ChebGonaz_DraugrArcher`
-![]() | Skeleton Woodcutter | `ChebGonaz_SkeletonWoodcutter`
+![](img/skeletonwoodcutter.jpg) | Skeleton Woodcutter | `ChebGonaz_SkeletonWoodcutter`
