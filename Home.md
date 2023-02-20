@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 1.8.3.
+Documentation for version 1.8.7.
 
 ## Upgrade Guide
 
@@ -17,6 +17,7 @@ Image | Name
 ![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | [Necromancer Hood](wiki/item_necromancerhood)
 ![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | [Spectral Shroud](wiki/item_spectralshroud)
 ![](img/chebgonaz_orbofbeckoning_icon.png) | [Orb of Beckoning](wiki/OrbOfBeckoning)
+![](img/necropack.png) | [Necromancy Backpack](wiki/NecromancyBackpack)
 
 ## Structures
 
