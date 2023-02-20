@@ -1,6 +1,6 @@
 # Necromancy Backpack
 
-Minions will follow this orb wherever you throw it.
+This is a combination and reskin of one of Vapok's backpacks and the Spectral Shroud.
 
 **Requires:** [Adventure Backpacks](https://github.com/Vapok/AdventureBackpacks) by Vapok ([Nexus](https://www.nexusmods.com/valheim/mods/2204), [Thunderstore](https://valheim.thunderstore.io/package/Vapok/AdventureBackpacks/))
 
