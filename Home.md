@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 1.8.7.
+Documentation for version 1.9.0.
 
 ## Upgrade Guide
 
@@ -27,6 +27,7 @@ Image | Name
 ![](img/chebgonaz_neckrogathererpylon_icon.png) | [Neckro Gatherer Pylon](wiki/piece_neckropylon)
 ![](img/chebgonaz_refuelerpylon_icon.png) | [Refueler Pylon](wiki/piece_refueler)
 ![](img/chebgonaz_spiritpylon_icon.png) | [Spirit Pylon](wiki/piece_spiritpylon)
+![](img/chebgonaz_farmingpylon_icon.png) | [Farming Pylon](wiki/FarmingPylon)
 
 ## Creatures
 
@@ -43,3 +44,4 @@ Image | Name | Internal ID
 ![](img/draugrwarrior.jpg) | Draugr Warrior | `ChebGonaz_DraugrWarrior`
 ![](img/draugrarcher.jpg) | Draugr Archer | `ChebGonaz_DraugrArcher`
 ![](img/skeletonwoodcutter.jpg) | Skeleton Woodcutter | `ChebGonaz_SkeletonWoodcutter`
+![](img/skeletonminer.jpg) | Skeleton Miner | `ChebGonaz_SkeletonMiner`
