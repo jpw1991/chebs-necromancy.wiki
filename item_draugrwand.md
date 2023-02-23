@@ -13,14 +13,18 @@ Image | Name | Made at | Internal Name
 - 5 Bronze
 - 1 TrophyDraugr
 
-**Creates**
+## Creates
 
 Image | Name | Consumes
 --- | --- | ---
 ![](img/draugrwarrior.jpg) | [Draugr Warrior](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
 ![](img/draugrarcher.jpg) | [Draugr Archer](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
 
-**Meat**
+## Controls
+
+Please see [Controls and States](wiki/Controls-and-States).
+
+## Meat
 
 It checks and consumes the first one it finds in the following order - so low quality meats are preferred to high quality:
 
