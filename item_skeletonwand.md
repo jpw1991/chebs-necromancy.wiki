@@ -22,6 +22,19 @@ Image | Name | Consumes | Can Wear Armor?
 ![](img/skeletonwoodcutter.jpg) | Skeleton Woodcutter | 3 BoneFragments, 1 Flint | No
 ![](img/skeletonminer.jpg) | Skeleton Miner | 3 BoneFragments, 1 HardAntler | No
 
+## Controls
+
+All controls are configurable via config. By default:
+
+Key(s) | Effect | Description
+--- | --- | ---
+`B` | Create minion. | Creates a minion. Holding `Shift` will unlock resource consumption.
+`H` | Create archer minion. | Holding `Shift` will unlock resource consumption.
+`F` | **Follow** | Nearby minions will follow (configurable range).
+`T` | **Wait** | Following minions will wait.
+`Shift+T` | **Roam** | Following minions will roam.
+`G` | Following minions teleport to you
+
 ## Armor
 
 Holding Shift while summoning a skeleton permits it to wear armor or become a mage. Armor dramatically increases the toughness of a skeleton.
