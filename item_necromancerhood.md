@@ -2,7 +2,7 @@
 
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
-![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | Necromancer Hood | Workbench | `ChebGonaz_NecromancerHood`
+![](img/chebgonaz_necromancerhood_icon.png) | Necromancer Hood | Workbench | `ChebGonaz_NecromancerHood`
 
 **Requires**
 

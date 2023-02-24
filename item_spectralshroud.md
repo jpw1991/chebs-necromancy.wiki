@@ -2,7 +2,7 @@
 
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
-![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | Spectral Shroud | Workbench | `ChebGonaz_SpectralShroud`
+![](img/chebgonaz_spectralshroud_icon.png) | Spectral Shroud | Workbench | `ChebGonaz_SpectralShroud`
 
 **Requires**
 

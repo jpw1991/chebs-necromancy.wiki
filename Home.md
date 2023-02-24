@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 1.9.0.
+Documentation for version 1.10.0.
 
 ## Upgrade Guide
 
@@ -14,8 +14,8 @@ Image | Name
 --- | ---
 ![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/item_skeletonwand)
 ![](img/draugr_staff_icon.png) | [Draugr Wand](wiki/item_draugrwand)
-![](https://static.wikia.nocookie.net/valheim/images/b/b9/Troll_leather_helmet.png/revision/latest?cb=20210209145602) | [Necromancer Hood](wiki/item_necromancerhood)
-![](https://static.wikia.nocookie.net/valheim/images/9/90/Troll_hide_cape.png/revision/latest?cb=20210209145246) | [Spectral Shroud](wiki/item_spectralshroud)
+![](img/chebgonaz_necromancerhood_icon.png) | [Necromancer Hood](wiki/item_necromancerhood)
+![](img/chebgonaz_spectralshroud_icon.png) | [Spectral Shroud](wiki/item_spectralshroud)
 ![](img/chebgonaz_orbofbeckoning_icon.png) | [Orb of Beckoning](wiki/OrbOfBeckoning)
 ![](img/necropack.png) | [Necromancy Backpack](wiki/NecromancyBackpack)
 
