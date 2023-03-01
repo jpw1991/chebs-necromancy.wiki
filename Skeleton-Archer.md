@@ -2,7 +2,7 @@
 
 ![](img/skelearcher.jpg)
 
-Skeleton Archers use bows and their weapons and arrow types are dependent upon what's in your inventory when you create them. Use Shift+B while wielding a Skeleton Wand to create an archer. Their bow type comes from the arrows in your inventory, while the armor type comes from hides or ingots in your inventory.
+Skeleton Archers use bows and their weapons and arrow types are dependent upon what's in your inventory when you create them. Use H while wielding a Skeleton Wand to create an archer, or Shift+H to create an armored one. Their bow type comes from the arrows in your inventory, while the armor type comes from hides or ingots in your inventory.
 
 ## Types
 
