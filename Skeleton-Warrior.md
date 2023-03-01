@@ -6,11 +6,24 @@ Skeleton Warriors are melee units and their weapons are dependent upon what's in
 
 ## Types
 
-Type | Armor Value | Requirements | Description | Internal ID | Equipment IDs
---- | --- | --- | --- | --- | ---
-Naked | 0 | Nothing | Club warrior. | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`
-Leather | 6 | Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales | Club wielding warrior in leather armor. | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetLeather`, `ArmorLeatherChest`, `ArmorLeatherLegs`
-Bronze | 24 | Bronze | Club wielding warrior. | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetBronze`, `ArmorBronzeChest`, `ArmorBronzeLegs`
-Iron | 46 | Iron | Club wielding warrior. | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetIron`, `ArmorIronChest`, `ArmorIronLegs`
-Black Metal | 84 | Black Metal | Club wielding warrior. | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetBlackIronSkeleton`, `ChebGonaz_ArmorBlackIronChest`, `ChebGonaz_ArmorBlackIronLegs`
-Porcupine | Varies | 5 Needles | Porcupine warrior. Can wear any armor, but wields a Needle Mace. | `ChebGonaz_SkeletonWarriorNeedle` | `ChebGonaz_SkeletonMaceNeedle`
+Type | Defence | Base Damage | Requirements | Description
+--- | --- | --- | --- | ---
+Naked | 0 | 12 | Nothing | Club warrior.
+Leather | 6 | 12 | Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales | Club warrior in leather armor.
+Bronze | 24 | 35 | Bronze | Axe/Sword/Mace warrior with bronze equipment.
+Iron | 46 | 55 | Iron | Axe/Sword/Mace warrior with iron equipment.
+Black Metal | 75 | 84 | Black Metal | Axe/Sword/Mace warrior with black metal equipment. 
+Porcupine | 80 | Varies | 5 Needles | Porcupine warrior. Can wear any armor, but wields a Needle Mace.
+
+## Internal IDs
+
+If you want to know the internal IDs of the creatures and the equipment that they use, here's the info.
+
+Type | Internal ID | Equipment IDs
+--- | --- | ---
+Naked | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`
+Leather | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetLeather`, `ArmorLeatherChest`, `ArmorLeatherLegs`
+Bronze |`ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceBronze`, `ChebGonaz_SkeletonSwordBronze`, `ChebGonaz_SkeletonAxeBronze`, `ChebGonaz_SkeletonHelmetBronze`, `ArmorBronzeChest`, `ArmorBronzeLegs`
+Iron | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceIron`, `ChebGonaz_SkeletonSwordIron`, `ChebGonaz_SkeletonAxe`, `ChebGonaz_SkeletonHelmetIron`, `ArmorIronChest`, `ArmorIronLegs`
+Black Metal | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceBlackMetal`, `ChebGonaz_SkeletonSwordBlackMetal`, `ChebGonaz_SkeletonAxeBlackMetal`, `ChebGonaz_SkeletonHelmetBlackIronSkeleton`, `ChebGonaz_ArmorBlackIronChest`, `ChebGonaz_ArmorBlackIronLegs`
+Porcupine | `ChebGonaz_SkeletonWarriorNeedle` | `ChebGonaz_SkeletonMaceNeedle`
