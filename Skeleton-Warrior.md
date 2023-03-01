@@ -2,7 +2,7 @@
 
 ![](img/warriorskeleton.jpg)
 
-Skeleton Warriors are melee units and their weapons are dependent upon what's in your inventory when you create them. Use Shift+B while wielding a Skeleton Wand to create a warrior.
+Skeleton Warriors are melee units and their weapons are dependent upon what's in your inventory when you create them. Use B while wielding a Skeleton Wand to create a warrior, or Shift+B to create an armored one.
 
 ## Types
 
