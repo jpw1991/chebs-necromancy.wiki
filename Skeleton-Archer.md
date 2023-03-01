@@ -18,7 +18,7 @@ Silver | 20 piercing, 20 spirit | 10 silver arrows
 
 ## Internal IDs
 
-If you want to know the internal IDs of the creatures and the equipment that they use, here's the info. For armor IDs, see the [Skeleton Warrior](wiki/Skeleton-Warrior) page because here is just bow information.
+If you want to know the internal IDs of the creatures and the equipment that they use, here's the info. For armor IDs, see the [Skeleton Warrior](wiki/Skeleton_Warrior) page because here is just bow information.
 
 Bow | Internal ID
 --- | ---
