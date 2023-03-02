@@ -17,12 +17,12 @@ Image | Name | Made at | Internal Name
 
 Image | Name | Consumes
 --- | --- | ---
-![](img/draugrwarrior.jpg) | [Draugr Warrior](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
-![](img/draugrarcher.jpg) | [Draugr Archer](minion_draugrwarrior.md) | 3 BoneFragments, 1 Meat
+![](img/draugrwarrior.jpg) | [Draugr Warrior](wiki/DraugrWarrior) | 3 BoneFragments, 1 Meat
+![](img/draugrarcher.jpg) | [Draugr Archer](wiki/DraugrArcher) | 3 BoneFragments, 1 Meat
 
 ## Controls
 
-Please see [Controls and States](wiki/Controls-and-States).
+Please see [Controls and States](wiki/ControlsAndStates).
 
 ## Meat
 
@@ -38,14 +38,10 @@ It checks and consumes the first one it finds in the following order - so low qu
 - Hare meat
 - Seeker Meat
 
-## Tiers
+## Equipment
 
-If you want to raise the draugr' damage via other mods, use the internal IDs listed below to raise the weapon damage.
+Draugr use the same equipment as skeletons.
 
-Minion (Tier) | Necromancy Level (NL) | Base HP | Weapon (Internal ID) | Base Damage
---- | --- | --- | --- | ---
-Warrior (1) | `>= 0`  | `100 + NL * modifier` | Draugr Axe (`draugr_axe`) | Slash 48, Chop 15
-Archer (1) | `>= 0` | `100 + NL * modifier` | Draugr Bow (`draugr_bow`) | Pierce 48
 
 ## Quality
 

@@ -23,7 +23,7 @@ Type | Internal ID | Equipment IDs
 --- | --- | ---
 Naked | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`
 Leather | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonClub`, `ChebGonaz_SkeletonHelmetLeather`, `ArmorLeatherChest`, `ArmorLeatherLegs`
-Bronze |`ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceBronze`, `ChebGonaz_SkeletonSwordBronze`, `ChebGonaz_SkeletonAxeBronze`, `ChebGonaz_SkeletonHelmetBronze`, `ArmorBronzeChest`, `ArmorBronzeLegs`
-Iron | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceIron`, `ChebGonaz_SkeletonSwordIron`, `ChebGonaz_SkeletonAxe`, `ChebGonaz_SkeletonHelmetIron`, `ArmorIronChest`, `ArmorIronLegs`
-Black Metal | `ChebGonaz_SkeletonWarrior` | `ChebGonaz_SkeletonMaceBlackMetal`, `ChebGonaz_SkeletonSwordBlackMetal`, `ChebGonaz_SkeletonAxeBlackMetal`, `ChebGonaz_SkeletonHelmetBlackIronSkeleton`, `ChebGonaz_ArmorBlackIronChest`, `ChebGonaz_ArmorBlackIronLegs`
+Bronze |`ChebGonaz_SkeletonWarriorTier2` | `ChebGonaz_SkeletonMaceBronze`, `ChebGonaz_SkeletonSwordBronze`, `ChebGonaz_SkeletonAxeBronze`, `ChebGonaz_SkeletonHelmetBronze`, `ArmorBronzeChest`, `ArmorBronzeLegs`
+Iron | `ChebGonaz_SkeletonWarriorTier3` | `ChebGonaz_SkeletonMaceIron`, `ChebGonaz_SkeletonSwordIron`, `ChebGonaz_SkeletonAxe`, `ChebGonaz_SkeletonHelmetIron`, `ArmorIronChest`, `ArmorIronLegs`
+Black Metal | `ChebGonaz_SkeletonWarriorTier4` | `ChebGonaz_SkeletonMaceBlackMetal`, `ChebGonaz_SkeletonSwordBlackMetal`, `ChebGonaz_SkeletonAxeBlackMetal`, `ChebGonaz_SkeletonHelmetBlackIronSkeleton`, `ChebGonaz_ArmorBlackIronChest`, `ChebGonaz_ArmorBlackIronLegs`
 Porcupine | `ChebGonaz_SkeletonWarriorNeedle` | `ChebGonaz_SkeletonMaceNeedle`

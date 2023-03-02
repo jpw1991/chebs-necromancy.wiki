@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 1.10.0.
+Documentation for version 2.1.0.
 
 ## Upgrade Guide
 
@@ -12,10 +12,10 @@ From | To | Help
 
 Image | Name
 --- | ---
-![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/item_skeletonwand)
-![](img/draugr_staff_icon.png) | [Draugr Wand](wiki/item_draugrwand)
-![](img/chebgonaz_necromancerhood_icon.png) | [Necromancer Hood](wiki/item_necromancerhood)
-![](img/chebgonaz_spectralshroud_icon.png) | [Spectral Shroud](wiki/item_spectralshroud)
+![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/SkeletonWand)
+![](img/draugr_staff_icon.png) | [Draugr Wand](wiki/DraugrWand)
+![](img/chebgonaz_necromancerhood_icon.png) | [Necromancer Hood](wiki/NecromancerHood)
+![](img/chebgonaz_spectralshroud_icon.png) | [Spectral Shroud](wiki/SpectralShroud)
 ![](img/chebgonaz_orbofbeckoning_icon.png) | [Orb of Beckoning](wiki/OrbOfBeckoning)
 ![](img/necropack.png) | [Necromancy Backpack](wiki/NecromancyBackpack)
 
@@ -23,25 +23,25 @@ Image | Name
 
 Image | Name
 --- | ---
-![](img/chebgonaz_batpylon_icon.png) | [Bat Beacon](wiki/piece_batbeacon)
-![](img/chebgonaz_neckrogathererpylon_icon.png) | [Neckro Gatherer Pylon](wiki/piece_neckropylon)
-![](img/chebgonaz_refuelerpylon_icon.png) | [Refueler Pylon](wiki/piece_refueler)
-![](img/chebgonaz_spiritpylon_icon.png) | [Spirit Pylon](wiki/piece_spiritpylon)
+![](img/chebgonaz_batpylon_icon.png) | [Bat Beacon](wiki/BatBeacon)
+![](img/chebgonaz_neckrogathererpylon_icon.png) | [Neckro Gatherer Pylon](wiki/NeckroPylon)
+![](img/chebgonaz_refuelerpylon_icon.png) | [Refueler Pylon](wiki/RefuelerPylon)
+![](img/chebgonaz_spiritpylon_icon.png) | [Spirit Pylon](wiki/SpiritPylon)
 ![](img/chebgonaz_farmingpylon_icon.png) | [Farming Pylon](wiki/FarmingPylon)
 
 ## Creatures
 
 Image | Name | Internal ID
 --- | --- | ---
-![](img/warriorskeleton.jpg) | Skeleton Warrior | `ChebGonaz_SkeletonWarrior`, `ChebGonaz_SkeletonWarriorTier2`, `ChebGonaz_SkeletonWarriorTier3`
-![](img/skelearcher.jpg) | Skeleton Archer | `ChebGonaz_SkeletonArcher`, `ChebGonaz_SkeletonArcherTier2`, `ChebGonaz_SkeletonArcherTier3`
-![](img/mageskele.jpg) | Skeleton Mage | `ChebGonaz_SkeletonMage`, `ChebGonaz_SkeletonMageTier2`, `ChebGonaz_SkeletonMageTier3`
-![](img/poisonskeleton.jpg) | Poison Skeleton | `ChebGonaz_PoisonSkeleton`, `ChebGonaz_PoisonSkeleton2`, `ChebGonaz_PoisonSkeleton3`
+![](img/warriorskeleton.jpg) | [Skeleton Warrior](wiki/SkeletonWarrior) | `ChebGonaz_SkeletonWarrior`, `ChebGonaz_SkeletonWarriorTier2`, `ChebGonaz_SkeletonWarriorTier3`
+![](img/skelearcher.jpg) | [Skeleton Archer](wiki/SkeletonArcher) | `ChebGonaz_SkeletonArcher`, `ChebGonaz_SkeletonArcherTier2`, `ChebGonaz_SkeletonArcherTier3`
+![](img/mageskele.jpg) | [Skeleton Mage](wiki/SkeletonMage) | `ChebGonaz_SkeletonMage`, `ChebGonaz_SkeletonMageTier2`, `ChebGonaz_SkeletonMageTier3`
+![](img/poisonskeleton.jpg) | [Poison Skeleton](wiki/PoisonSkeleton) | `ChebGonaz_PoisonSkeleton`, `ChebGonaz_PoisonSkeleton2`, `ChebGonaz_PoisonSkeleton3`
 ![](img/guardianwraith.jpg) | Guardian Wraith | `ChebGonaz_Wraith`
 ![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost | `ChebGonaz_SpiritPylonGhost`
 ![](img/neckro.jpg) | Neckro Gatherer | `ChebGonaz_NeckroGatherer`
 ![](img/bat.jpg) | Bat | `ChebGonaz_Bat`
-![](img/draugrwarrior.jpg) | Draugr Warrior | `ChebGonaz_DraugrWarrior`
-![](img/draugrarcher.jpg) | Draugr Archer | `ChebGonaz_DraugrArcher`
-![](img/skeletonwoodcutter.jpg) | Skeleton Woodcutter | `ChebGonaz_SkeletonWoodcutter`
-![](img/skeletonminer.jpg) | Skeleton Miner | `ChebGonaz_SkeletonMiner`
+![](img/draugrwarrior.jpg) | [Draugr Warrior](wiki/DraugrWarrior) | `ChebGonaz_DraugrWarrior`
+![](img/draugrarcher.jpg) | [Draugr Archer](wiki/DraugrArcher) | `ChebGonaz_DraugrArcher`
+![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](wiki/SkeletonWoodcutter) | `ChebGonaz_SkeletonWoodcutter`
+![](img/skeletonminer.jpg) | [Skeleton Miner](wiki/SkeletonMiner) | `ChebGonaz_SkeletonMiner`
