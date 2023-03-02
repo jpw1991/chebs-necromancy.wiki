@@ -22,7 +22,7 @@ Image | Name | Consumes
 
 ## Controls
 
-Please see [Controls and States](wiki/ControlsAndStates).
+Please see [Controls and States](ControlsAndStates).
 
 ## Meat
 
