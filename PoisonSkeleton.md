@@ -8,11 +8,11 @@ Poison Skeletons are larger and tougher than regular skeleton warriors and their
 
 Type | Defence | Base Damage | Requirements | Description
 --- | --- | --- | --- | ---
-Naked | 0 | 20 blunt, 30 poison | Nothing | Mace warrior.
-Leather | 6 | 20 blunt, 30 poison | Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales | Mace warrior in leather armor.
-Bronze | 24 | 40 blunt, 40 poison | Bronze | Mace warrior with bronze equipment.
-Iron | 46 | 80 blunt, 50 poison | Iron | Mace warrior with iron equipment.
-Black Metal | 75 | 80 blunt, 50 poison | Black Metal | Mace warrior with black metal equipment. 
+Naked | 0 | 20 blunt, 30 poison | Guck | Mace warrior.
+Leather | 6 | 20 blunt, 30 poison | Guck & Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales | Mace warrior in leather armor.
+Bronze | 24 | 40 blunt, 40 poison | Guck & Bronze | Mace warrior with bronze equipment.
+Iron | 46 | 80 blunt, 50 poison | Guck & Iron | Mace warrior with iron equipment.
+Black Metal | 75 | 80 blunt, 50 poison | Guck & Black Metal | Mace warrior with black metal equipment. 
 
 ## Internal IDs
 
