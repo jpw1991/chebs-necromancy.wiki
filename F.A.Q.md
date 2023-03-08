@@ -2,7 +2,7 @@
 
 Question | Answer
 --- | ---
-How do I kill minions? | They count as tames, so use butcher's knife
+How do I kill minions? | Hit them with a wand.
 What do minions eat? | Nothing. They are just tames so that they earn you Necromancy XP and get a funny name.
 What meats work for spawning Draugr? | Boar Meat, Neck Tail, Deer Meat, Lox Meat, Wolf Meat, Serpent Meat, Chicken Meat, Hare meat. It checks and consumes the first one it finds in that order - so low quality meats are preferred to high quality.
 Can I heal minions? | Not yet, unless you use other mods that permit healing. I want to add healing eventually in some form.
