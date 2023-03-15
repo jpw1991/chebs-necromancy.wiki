@@ -1,12 +1,19 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 2.2.2.
+Documentation for version 2.3.10.
 
 ## Upgrade Guide
 
 From | To | Help
 --- | --- | ---
 1.6.0 | 1.7.0 | [Guide](wiki/Upgrade_1.6.0_to_1.7.0)
+
+### Requirements
+
+Version | Requirements
+--- | ---
+`2.3.10 and above` | Jotunn 2.11.0, BepInEx 5.4.2100
+`older` | Jotunn 2.10.4, BepInEx 5.4.1901
 
 ## Items
 
@@ -46,3 +53,4 @@ Image | Name | Internal ID
 ![](img/draugrarcher.jpg) | [Draugr Archer](wiki/DraugrArcher) | `ChebGonaz_DraugrArcher`
 ![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](wiki/SkeletonWoodcutter) | `ChebGonaz_SkeletonWoodcutter`
 ![](img/skeletonminer.jpg) | [Skeleton Miner](wiki/SkeletonMiner) | `ChebGonaz_SkeletonMiner`
+![](img/leech.jpg) | [Leech](wiki/Leech) | `ChebGonaz_Leech`

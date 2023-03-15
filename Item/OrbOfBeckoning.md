@@ -1,6 +1,6 @@
 # Orb of Beckoning
 
-Minions will follow this orb wherever you throw it.
+Minions will follow this orb wherever you throw it. It also creatures mages and leeches.
 
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
@@ -21,6 +21,17 @@ Image | Name | Made at | Internal Name
 	+ Any minions that belong to you that are following the orb will come back.
 - The orb expires after 20 seconds and when it expires the minions will also return.
 - Only minions that are following you will follow your orbs.
+
+## Creates
+
+Image | Name | Consumes | Can Wear Armor?
+--- | --- | --- | ---
+![](img/mageskeleton.jpg) | [Skeleton Mage](wiki/SkeletonMage) | 3 BoneFragments, 1 Surtling core, 1 Ingot (Bronze/Iron/Blackmetal) | Yes
+![](img/leech.jpg) | [Skeleton Archer](wiki/SkeletonArcher) | 2 Bloodbags, 2 Entrails  | No
+
+## Controls
+
+Please see [Controls and States](ControlsAndStates).
 
 ## Extra Info
 
