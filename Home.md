@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 2.3.10.
+Documentation for version 2.3.11.
 
 ## Upgrade Guide
 

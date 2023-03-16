@@ -233,7 +233,10 @@
 | `RepairPylonUpdateInterval` | How long a Repair Pylon waits between checking containers (lower values may negatively impact performance). [Synced with Server] | `Setting type: Single` | `Default value: 5` |
 | `RepairPylonContainerWidth` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
 | `RepairPylonContainerHeight` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
-| `ResinConsumedPerPointOfDamage` | How low a structure's health must drop in order for it to be repaired. [Synced with Server] | `Setting type: Single` | `Default value: 0.25` |
+| `FuelConsumedPerPointOfDamage` | How much fuel is consumed per point of damage. For example at 0.01 it will cost 1 fuel per 100 points of damage healed. [Synced with Server] | `Setting type: Single` | `Default value: 0.01` |
+| `RepairWoodWhen` | How low a wooden structure's health must drop in order for it to be repaired. Set to 0 to repair regardless of damage. [Synced with Server] | `Setting type: Single` | `Default value: 0.25` |
+| `RepairOtherWhen` | How low a non-wood structure's health must drop in order for it to be repaired. Set to 0 to repair regardless of damage. [Synced with Server] | `Setting type: Single` | `Default value: 0` |
+| `Fuels` | The items that are consumed as fuel when repairing. Please use a comma-delimited list of prefab names. [Synced with Server] | `Setting type: String` | `Default value: Resin,GreydwarfEye,Pukeberries` |
 
 ## SkeletonMiner (Server Synced)
 
