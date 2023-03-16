@@ -1,0 +1,352 @@
+# Configs
+
+## BatBeacon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `BatBeaconAllowed` | Whether making a Spirit Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `BatBeaconBuildCosts` | Materials needed to build the bat beacon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: FineWood:10,Silver:5,Guck:15` |
+| `BatBeaconSightRadius` | How far a bat beacon can see enemies. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `BatBeaconGhostDuration` | How long a bat persists. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `BatBeaconDelayBetweenBats` | How long a bat beacon wait before being able to spawn another bat. [Synced with Server] | `Setting type: Single` | `Default value: 0.5` |
+| `BatBeaconMaxBats` | The maximum number of bats that a bat beacon can spawn. [Synced with Server] | `Setting type: Int32` | `Default value: 15` |
+
+## BatLantern
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `BatLanternAllowed` | Whether making a bat lantern is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `BatLanternBuildCosts` | Materials needed to build the bat lantern. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: FineWood:10,Silver:5,Guck:15` |
+
+## DraugrMinion (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `DropOnDeath` | Whether a minion refunds anything when it dies. | `Setting type: DropType` | `Default value: JustResources` |
+| `PackDroppedItemsIntoCargoCrate` | If set to true, dropped items will be packed into a cargo crate. This means they won't sink in water, which is useful for more valuable drops like Surtling Cores and metal ingots. | `Setting type: Boolean` | `Default value: true` |
+| `MaximumDraugr` | The maximum Draugr allowed to be created (0 = unlimited). | `Setting type: Int32` | `Default value: 0` |
+| `MinionLimitIncrementsEveryXLevels` | Attention: has no effect if minion limits are off. Increases player's maximum minion count by 1 every X levels. For example, if the limit is 3 draugr and this is set to 10, then at level 10 Necromancy the player can have 4 minions. Then 5 at level 20, and so on. | `Setting type: Int32` | `Default value: 10` |
+
+## DraugrWand (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `DraugrCommandRange` | The range from which nearby Draugr will hear your command. | `Setting type: Single` | `Default value: 20` |
+
+## DraugrWand (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `DraugrWandAllowed` | Whether crafting a Draugr Wand is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `DraugrWandCraftingStation` | Crafting station where Draugr Wand is available | `Setting type: CraftingTable` | `Default value: Forge` |
+| `DraugrWandCraftingStationLevel` | Crafting station level required to craft Draugr Wand | `Setting type: Int32` | `Default value: 1` |
+| `DraugrWandCraftingCosts` | Materials needed to craft Draugr Wand. None or Blank will use Default settings. | `Setting type: String` | `Default value: ElderBark:5,FineWood:5,Bronze:5,TrophyDraugr:1` |
+| `DraugrAllowed` | If false, draugr aren't loaded at all and can't be summoned. | `Setting type: Boolean` | `Default value: true` |
+| `DraugrBaseHealth` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 80` |
+| `DraugrHealthMultiplier` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 2.5` |
+| `DraugrTierOneQuality` | Star Quality of tier 1 Draugr minions | `Setting type: Int32` | `Default value: 1` |
+| `DraugrTierTwoQuality` | Star Quality of tier 2 Draugr minions | `Setting type: Int32` | `Default value: 2` |
+| `DraugrTierTwoLevelReq` | Necromancy skill level required to summon Tier 2 Draugr | `Setting type: Int32` | `Default value: 35` |
+| `DraugrTierThreeQuality` | Star Quality of tier 3 Draugr minions | `Setting type: Int32` | `Default value: 3` |
+| `DraugrTierThreeLevelReq` | Necromancy skill level required to summon Tier 3 Draugr | `Setting type: Int32` | `Default value: 70` |
+| `DraugrMeatRequired` | How many pieces of meat it costs to make a Draugr. | `Setting type: Int32` | `Default value: 2` |
+| `DraugrBoneFragmentsRequired` | How many bone fragments it costs to make a Draugr. | `Setting type: Int32` | `Default value: 6` |
+| `DraugrNecromancyLevelIncrease` | How much creating a Draugr contributes to your Necromancy level increasing. | `Setting type: Single` | `Default value: 1.5` |
+
+## FarmingPylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `FarmingPylonAllowed` | Whether making a Farming Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `FarmingPylonBuildCosts` | Materials needed to build a Farming Pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: FineWood:15,IronNails:15,SurtlingCore:1` |
+| `FarmingPylonSightRadius` | How far a Farming Pylon can reach  and crops. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `FarmingPylonUpdateInterval` | How long a Farming Pylon waits between checking containers and crops (lower values may negatively impact performance). [Synced with Server] | `Setting type: Single` | `Default value: 5` |
+| `FarmingPylonPickableList` | A list of pickable IDs. [Synced with Server] | `Setting type: String` | `Default value: Pickable_Barley,Pickable_Barley_Wild,Pickable_Carrot,Pickable_Dandelion,Pickable_Flax,Pickable_Flax_Wild,Pickable_Mushroom,Pickable_Mushroom_blue,Pickable_Mushroom_JotunPuffs,Pickable_Mushroom_Magecap,Pickable_Mushroom_yellow,Pickable_Onion,Pickable_SeedCarrot,Pickable_SeedOnion,Pickable_SeedTurnip,Pickable_Thistle,Pickable_Turnip` |
+
+## General (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `RadeonFriendly` | ONLY set this to true if you have graphical issues with the mod. It will disable all particle effects for the mod's prefabs which seem to give users with Radeon cards trouble for unknown reasons. If you have problems with lag it might also help to switchthis setting on. | `Setting type: Boolean` | `Default value: false` |
+
+## General (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `BoneFragmentsDroppedAmountMin` | The minimum amount of bones dropped by creatures. | `Setting type: Int32` | `Default value: 1` |
+| `BoneFragmentsDroppedAmountMax` | The maximum amount of bones dropped by creatures. | `Setting type: Int32` | `Default value: 3` |
+| `BoneFragmentsDroppedChance` | The chance of bones dropped by creatures (0 = 0%, 1 = 100%). | `Setting type: Single` | `Default value: 0.25` |
+| `ArmorLeatherScrapsRequired` | The amount of LeatherScraps required to craft a minion in leather armor. | `Setting type: Int32` | `Default value: 2` |
+| `ArmorBronzeRequired` | The amount of Bronze required to craft a minion in bronze armor. | `Setting type: Int32` | `Default value: 1` |
+| `ArmoredIronRequired` | The amount of Iron required to craft a minion in iron armor. | `Setting type: Int32` | `Default value: 1` |
+| `MageSurtlingCoresRequired` | The amount of surtling cores required to craft a mage. | `Setting type: Int32` | `Default value: 1` |
+| `ArmorBlackIronRequired` | The amount of Black Metal required to craft a minion in black iron armor. | `Setting type: Int32` | `Default value: 1` |
+| `ArcherTier1ArrowsRequired` | The amount of wood arrows required to craft a tier 1 archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherTier2ArrowsRequired` | The amount of bronze arrows required to craft a tier 2 archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherTier3ArrowsRequired` | The amount of iron arrows required to craft a tier 3 archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherFrostArrowsRequired` | The amount of frost arrows required to craft a frost archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherFireArrowsRequired` | The amount of fire arrows required to craft a fire archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherPoisonArrowsRequired` | The amount of poison arrows required to craft a poison archer. | `Setting type: Int32` | `Default value: 10` |
+| `ArcherSilverArrowsRequired` | The amount of silver arrows required to craft a silver archer. | `Setting type: Int32` | `Default value: 10` |
+| `NeedlesRequired` | The amount of needles required to craft a needle warrior. | `Setting type: Int32` | `Default value: 5` |
+| `DurabilityDamage` | Whether using a wand damages its durability. | `Setting type: Boolean` | `Default value: true` |
+| `DurabilityDamageWarrior` | How much creating a warrior damages a wand. | `Setting type: Single` | `Default value: 1` |
+| `DurabilityDamageArcher` | How much creating an archer damages a wand. | `Setting type: Single` | `Default value: 3` |
+| `DurabilityDamageMage` | How much creating a mage damages a wand. | `Setting type: Single` | `Default value: 5` |
+| `DurabilityDamagePoison` | How much creating a poison skeleton damages a wand. | `Setting type: Single` | `Default value: 5` |
+| `DurabilityDamageLeather` | How much armoring the minion in leather damages the wand (value is added on top of damage from minion type). | `Setting type: Single` | `Default value: 1` |
+| `DurabilityDamageBronze` | How much armoring the minion in bronze damages the wand (value is added on top of damage from minion type) | `Setting type: Single` | `Default value: 1` |
+| `DurabilityDamageIron` | How much armoring the minion in iron damages the wand (value is added on top of damage from minion type) | `Setting type: Single` | `Default value: 1` |
+| `DurabilityDamageBlackIron` | How much armoring the minion in black iron damages the wand (value is added on top of damage from minion type) | `Setting type: Single` | `Default value: 1` |
+
+## Keybinds (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `ChebGonaz_SkeletonWandCreateMinion` | The key to create a warrior minion with. | `Setting type: KeyCode` | `Default value: B` |
+| `ChebGonaz_SkeletonWandCreateMinionGamepad` | The key to gamepad button to create a warrior minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_SkeletonWandCreateArcher` | The key to create an archer minion with. | `Setting type: KeyCode` | `Default value: H` |
+| `ChebGonaz_SkeletonWandCreateArcherGamepad` | The key to gamepad button to create an archer minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_SkeletonWandFollow` | The key to tell minions to follow. | `Setting type: KeyCode` | `Default value: F` |
+| `ChebGonaz_SkeletonWandFollowGamepad` | The gamepad button to tell minions to follow. | `Setting type: GamepadButton` | `Default value: ButtonWest` |
+| `ChebGonaz_SkeletonWandWait` | The key to tell minions to wait. | `Setting type: KeyCode` | `Default value: T` |
+| `ChebGonaz_SkeletonWandWaitGamepad` | The gamepad button to tell minions to wait. | `Setting type: GamepadButton` | `Default value: ButtonEast` |
+| `ChebGonaz_SkeletonWandTeleport` | The key to teleport following minions to you. | `Setting type: KeyCode` | `Default value: G` |
+| `ChebGonaz_SkeletonWandTeleportGamepad` | The gamepad button to teleport following minions to you. | `Setting type: GamepadButton` | `Default value: SelectButton` |
+| `ChebGonaz_SkeletonWandUnlockExtraResourceConsumption` | The key to permit consumption of additional resources when creating the minion eg. iron to make an armored skeleton. | `Setting type: KeyCode` | `Default value: LeftShift` |
+| `ChebGonaz_DraugrWandCreateMinion` | The key to create a warrior minion with. | `Setting type: KeyCode` | `Default value: B` |
+| `ChebGonaz_DraugrWandCreateMinionGamepad` | The key to gamepad button to create a warrior minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_DraugrWandCreateArcher` | The key to create an archer minion with. | `Setting type: KeyCode` | `Default value: H` |
+| `ChebGonaz_DraugrWandCreateArcherGamepad` | The key to gamepad button to create an archer minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_DraugrWandFollow` | The key to tell minions to follow. | `Setting type: KeyCode` | `Default value: F` |
+| `ChebGonaz_DraugrWandFollowGamepad` | The gamepad button to tell minions to follow. | `Setting type: GamepadButton` | `Default value: ButtonWest` |
+| `ChebGonaz_DraugrWandWait` | The key to tell minions to wait. | `Setting type: KeyCode` | `Default value: T` |
+| `ChebGonaz_DraugrWandWaitGamepad` | The gamepad button to tell minions to wait. | `Setting type: GamepadButton` | `Default value: ButtonEast` |
+| `ChebGonaz_DraugrWandTeleport` | The key to teleport following minions to you. | `Setting type: KeyCode` | `Default value: G` |
+| `ChebGonaz_DraugrWandTeleportGamepad` | The gamepad button to teleport following minions to you. | `Setting type: GamepadButton` | `Default value: SelectButton` |
+| `ChebGonaz_DraugrWandUnlockExtraResourceConsumption` | The key to permit consumption of additional resources when creating the minion eg. iron to make an armored skeleton. | `Setting type: KeyCode` | `Default value: LeftShift` |
+| `ChebGonaz_OrbOfBeckoningCreateMageMinion` | The key to create a mage minion with. | `Setting type: KeyCode` | `Default value: B` |
+| `ChebGonaz_OrbOfBeckoningCreateMageMinionGamepad` | The key to gamepad button to create a mage minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_OrbOfBeckoningFollow` | The key to tell minions to follow. | `Setting type: KeyCode` | `Default value: F` |
+| `ChebGonaz_OrbOfBeckoningFollowGamepad` | The gamepad button to tell minions to follow. | `Setting type: GamepadButton` | `Default value: ButtonWest` |
+| `ChebGonaz_OrbOfBeckoningWait` | The key to tell minions to wait. | `Setting type: KeyCode` | `Default value: T` |
+| `ChebGonaz_OrbOfBeckoningWaitGamepad` | The gamepad button to tell minions to wait. | `Setting type: GamepadButton` | `Default value: ButtonEast` |
+| `ChebGonaz_OrbOfBeckoningTeleport` | The key to teleport following minions to you. | `Setting type: KeyCode` | `Default value: G` |
+| `ChebGonaz_OrbOfBeckoningTeleportGamepad` | The gamepad button to teleport following minions to you. | `Setting type: GamepadButton` | `Default value: SelectButton` |
+| `ChebGonaz_OrbOfBeckoningUnlockExtraResourceConsumption` | The key to permit consumption of additional resources when creating the minion eg. iron to make an armored skeleton. | `Setting type: KeyCode` | `Default value: LeftShift` |
+
+## LeechMinion (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Allowed` | Set to false to disable leeches. | `Setting type: Boolean` | `Default value: true` |
+| `DropOnDeath` | Whether a minion refunds anything when it dies. | `Setting type: DropType` | `Default value: JustResources` |
+| `PackDroppedItemsIntoCargoCrate` | If set to true, dropped items will be packed into a cargo crate. This means they won't sink in water, which is useful for more valuable drops like Surtling Cores and metal ingots. | `Setting type: Boolean` | `Default value: true` |
+| `MaximumLeech` | The maximum leeches allowed to be created (0 = unlimited). | `Setting type: Int32` | `Default value: 0` |
+| `MinionLimitIncrementsEveryXLevels` | Attention: has no effect if minion limits are off. Increases player's maximum minion count by 1 every X levels. For example, if the limit is 3 leeches and this is set to 10, then at level 10 Necromancy the player can have 4 minions. Then 5 at level 20, and so on. | `Setting type: Int32` | `Default value: 10` |
+| `LeechBaseHealth` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 50` |
+| `LeechHealthMultiplier` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 0.5` |
+| `BloodBagsRequired` | The amount of bags required to summon a leech. | `Setting type: Int32` | `Default value: 2` |
+| `IntestinesRequired` | The amount of intestines required to summon a leech. | `Setting type: Int32` | `Default value: 2` |
+| `LeechTierOneQuality` | Star Quality of tier 1 Leech minions | `Setting type: Int32` | `Default value: 1` |
+| `LeechTierTwoQuality` | Star Quality of tier 2 Leech minions | `Setting type: Int32` | `Default value: 2` |
+| `LeechTierTwoLevelReq` | Necromancy skill level required to summon Tier 2 Leech | `Setting type: Int32` | `Default value: 35` |
+| `LeechTierThreeQuality` | Star Quality of tier 3 Leech minions | `Setting type: Int32` | `Default value: 3` |
+| `LeechTierThreeLevelReq` | Necromancy skill level required to summon Tier 3 Leech | `Setting type: Int32` | `Default value: 70` |
+| `LevelIncrease` | How much creating a leech contributes to necromancy level. | `Setting type: Single` | `Default value: 1` |
+
+## NeckroGatherer (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `NeckroGathererShowMessages` | Whether the Neckro Gatherer talks or not. | `Setting type: Boolean` | `Default value: true` |
+| `MaxSecondsBeforeDropoff` | The maximum amount of time, in seconds, before a Neckro is forced to return whatever it is currently carrying. If set to 0, this condition is ignored. | `Setting type: Single` | `Default value: 0` |
+
+## NeckroGatherer (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `NeckroGathererAllowed` | Whether the Neckro Gatherer is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `NeckroGathererLookRadius` | The radius in which the Neckro Gatherer can see items from. | `Setting type: Single` | `Default value: 500` |
+| `NeckroGathererDropoffPointRadius` | The radius in which the Neckro Gatherer looks for a container to store its load in. | `Setting type: Single` | `Default value: 1000` |
+| `NeckroGathererUpdateDelay` | The delay, in seconds, between item searching & pickup attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
+| `NeckroGathererPickupDelay` | The Neckro won't pick up items immediately upon seeing them. Rather, it will make note of them and pick them up if they're still on the ground after this delay. | `Setting type: Single` | `Default value: 10` |
+| `NeckroGathererPickupDistance` | How close a Neckro needs to be to an item to pick it up. | `Setting type: Single` | `Default value: 5` |
+
+## NeckroGathererPylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `NeckroGathererPylonAllowed` | Whether making a the pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `NeckroGathererPylonBuildCosts` | Materials needed to build the pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:15,NeckTail:25,SurtlingCore:1` |
+| `NeckroGathererSpawnInterval` | How often the pylon will attempt to create a Neckro Gatherer. [Synced with Server] | `Setting type: Single` | `Default value: 60` |
+| `NeckroGathererCreationCost` | How many Neck Tails get consumed when creating a Neckro Gatherer. [Synced with Server] | `Setting type: Int32` | `Default value: 1` |
+
+## NecromancerHood (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `NecromancerHoodAllowed` | Whether crafting a Necromancer's Hood is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `NecromancerHoodCraftingStation` | Crafting station where Necromancer Hood is available | `Setting type: CraftingTable` | `Default value: Workbench` |
+| `NecromancerHoodCraftingStationLevel` | Crafting station level required to craft Necromancer Hood | `Setting type: Int32` | `Default value: 1` |
+| `NecromancerHoodCraftingCosts` | Materials needed to craft Necromancer Hood. None or Blank will use Default settings. | `Setting type: String` | `Default value: WitheredBone:2,TrollHide:5` |
+| `NecromancerHoodSkillBonus` | How much wearing the item should raise the Necromancy level (set to 0 to have no set effect at all). | `Setting type: Int32` | `Default value: 10` |
+
+## NecroNeckGatherer (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `LargeCargoCrateAllowed` | Disallowing this will cause the ChebGonaz_LargeCargoCrate to not be loaded. Attention: it is essential for the correct functioning of the NecroNeck Gatherer minion. | `Setting type: Boolean` | `Default value: true` |
+| `LargeCargoCrateHeight` | Container slots = containerHeight * containerWidth = 5*5 = 25 | `Setting type: Int32` | `Default value: 2` |
+| `LargeCargoCrateWidth` | Container slots = containerHeight * containerWidth = 5*5 = 25 | `Setting type: Int32` | `Default value: 2` |
+
+## OrbOfBeckoning (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `OrbOfBeckoningAllowed` | Whether crafting an Orb of Beckoning is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `OrbOfBeckoningCraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: Workbench` |
+| `OrbOfBeckoningCraftingStationLevel` | Crafting station level required to craft. | `Setting type: Int32` | `Default value: 1` |
+| `OrbOfBeckoningCraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Crystal:5,SurtlingCore:5,Tar:25` |
+
+## RefuelerPylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `RefuelerPylonAllowed` | Whether making a Refueler Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `RefuelerPylonBuildCosts` | Materials needed to build a Refueler Pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:15,Coal:15,BoneFragments:15,SurtlingCore:1` |
+| `RefuelerPylonSightRadius` | How far a Refueler Pylon can reach containers. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `RefuelerPylonUpdateInterval` | How long a Refueler Pylon waits between checking containers (lower values may negatively impact performance). [Synced with Server] | `Setting type: Single` | `Default value: 5` |
+| `RefuelerPylonContainerWidth` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
+| `RefuelerPylonContainerHeight` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
+| `ManageFireplaces` | Whether making a Refueler Pylon will manage fireplaces. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `ManageSmelters` | Whether making a Refueler Pylon will manage smelters. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `ManageCookingStations` | Whether making a Refueler Pylon will manage cooking stations. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+
+## RepairPylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `RepairPylonAllowed` | Whether making a Repair Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `RepairPylonBuildCosts` | Materials needed to build a Repair Pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:15,GreydwarfEye:50,SurtlingCore:1` |
+| `RepairPylonSightRadius` | How far a Repair Pylon can reach containers. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `RepairPylonUpdateInterval` | How long a Repair Pylon waits between checking containers (lower values may negatively impact performance). [Synced with Server] | `Setting type: Single` | `Default value: 5` |
+| `RepairPylonContainerWidth` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
+| `RepairPylonContainerHeight` | Inventory size = width * height = 4 * 4 = 16. [Synced with Server] | `Setting type: Int32` | `Default value: 4` |
+| `ResinConsumedPerPointOfDamage` | How low a structure's health must drop in order for it to be repaired. [Synced with Server] | `Setting type: Single` | `Default value: 0.25` |
+
+## SkeletonMiner (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `ToolTier` | The tier of the skeleton's tool: 0 (deerbone), 1 (bronze), 2 (iron), 3 (black metal). | `Setting type: Int32` | `Default value: 3` |
+| `SkeletonMinerUpdateDelay` | The delay, in seconds, between wood searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
+| `LookRadius` | How far it can see wood. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
+| `RoamRange` | How far it will randomly run to in search of wood. | `Setting type: Single` | `Default value: 50` |
+| `RockInternalIDsList` | The types of rock the miner will attempt to mine. Internal IDs only. | `Setting type: String` | `Default value: rock1_mistlands,rock1_mountain,rock1_mountain_frac,rock2_heath,rock2_heath_frac,rock2_mountain,rock2_mountain_frac,Rock_3,Rock_3_frac,rock3_mountain,rock3_mountain_frac,rock3_silver,rock3_silver_frac,Rock_4,Rock_4_plains,rock4_coast,rock4_coast_frac,rock4_copper,rock4_copper_frac,rock4_forest,rock4_forest_frac,rock4_heath,rock4_heath_frac,Rock_7,Rock_destructible,rock_mistlands1,rock_mistlands1_frac,rock_mistlands2,RockDolmen_1,RockDolmen_2,RockDolmen_3,silvervein,silvervein_frac,MineRock_Tin,MineRock_Obsidian` |
+
+## SkeletonMinion (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `DropOnDeath` | Whether a minion refunds anything when it dies. | `Setting type: DropType` | `Default value: JustResources` |
+| `PackDroppedItemsIntoCargoCrate` | If set to true, dropped items will be packed into a cargo crate. This means they won't sink in water, which is useful for more valuable drops like Surtling Cores and metal ingots. | `Setting type: Boolean` | `Default value: true` |
+| `NecromancyLevelIncrease` | How much crafting a skeleton contributes to your Necromancy level increasing. | `Setting type: Single` | `Default value: 0.75` |
+| `PoisonSkeletonNecromancyLevelIncrease` | How much crafting a Poison Skeleton contributes to your Necromancy level increasing. | `Setting type: Single` | `Default value: 1` |
+| `ArcherSkeletonNecromancyLevelIncrease` | How much crafting an Archer Skeleton contributes to your Necromancy level increasing. | `Setting type: Single` | `Default value: 1` |
+| `MageSkeletonNecromancyLevelIncrease` | How much crafting a Poison Skeleton contributes to your Necromancy level increasing. | `Setting type: Single` | `Default value: 1` |
+| `MaximumSkeletons` | The maximum amount of skeletons that can be made (0 = unlimited). | `Setting type: Int32` | `Default value: 0` |
+| `MinionLimitIncrementsEveryXLevels` | Attention: has no effect if minion limits are off. Increases player's maximum minion count by 1 every X levels. For example, if the limit is 3 skeletons and this is set to 10, then at level 10 Necromancy the player can have 4 minions. Then 5 at level 20, and so on. | `Setting type: Int32` | `Default value: 10` |
+
+## SkeletonWand (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `SkeletonCommandRange` | The distance which nearby skeletons will hear your commands. | `Setting type: Single` | `Default value: 20` |
+
+## SkeletonWand (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `SkeletonWandAllowed` | Whether crafting a Skeleton Wand is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `SkeletonWandCraftingStation` | Crafting station where Skeleton Wand is available | `Setting type: CraftingTable` | `Default value: Workbench` |
+| `SkeletonWandCraftingStationLevel` | Crafting station level required to craft Skeleton Wand | `Setting type: Int32` | `Default value: 1` |
+| `SkeletonWandCraftingCosts` | Materials needed to craft Skeleton Wand. None or Blank will use Default settings. | `Setting type: String` | `Default value: Wood:5,Stone:1` |
+| `SkeletonsAllowed` | If false, skeletons aren't loaded at all and can't be summoned. | `Setting type: Boolean` | `Default value: true` |
+| `BoneFragmentsRequired` | The amount of Bone Fragments required to craft a skeleton. | `Setting type: Int32` | `Default value: 6` |
+| `SkeletonBaseHealth` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 20` |
+| `SkeletonHealthMultiplier` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 1.25` |
+| `SkeletonTierOneQuality` | Star Quality of tier 1 Skeleton minions | `Setting type: Int32` | `Default value: 1` |
+| `SkeletonTierTwoQuality` | Star Quality of tier 2 Skeleton minions | `Setting type: Int32` | `Default value: 2` |
+| `SkeletonTierTwoLevelReq` | Necromancy skill level required to summon Tier 2 Skeleton | `Setting type: Int32` | `Default value: 35` |
+| `SkeletonTierThreeQuality` | Star Quality of tier 3 Skeleton minions | `Setting type: Int32` | `Default value: 3` |
+| `SkeletonTierThreeLevelReq` | Necromancy skill level required to summon Tier 3 Skeleton | `Setting type: Int32` | `Default value: 90` |
+| `PoisonSkeletonBaseHealth` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 100` |
+| `PoisonSkeletonLevelRequired` | The Necromancy level needed to summon a Poison Skeleton. | `Setting type: Int32` | `Default value: 50` |
+| `PoisonSkeletonGuckRequired` | The amount of Guck required to craft a Poison Skeleton. | `Setting type: Int32` | `Default value: 1` |
+| `WoodcutterSkeletonFlintRequired` | The amount of Flint required to craft a Woodcutter Skeleton. | `Setting type: Int32` | `Default value: 1` |
+| `MinerSkeletonAntlerRequired` | The amount of HardAntler required to craft a Miner Skeleton. | `Setting type: Int32` | `Default value: 1` |
+| `SkeletonArmorValueMultiplier` | If you find the armor value for skeletons to be too low, you can multiply it here. By default, a skeleton wearing iron armor will have an armor value of 42 (14+14+14). A multiplier of 1.5 will cause this armor value to increase to 63. | `Setting type: Single` | `Default value: 1` |
+
+## SkeletonWoodcutter (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `ToolTier` | The tier of the skeleton's tool: 0 (stone), 1 (flint), 2 (bronze), 3 (iron) or 4 (black metal). | `Setting type: Int32` | `Default value: 3` |
+| `SkeletonWoodcutterUpdateDelay` | The delay, in seconds, between wood searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
+| `LookRadius` | How far it can see wood. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
+| `RoamRange` | How far it will randomly run to in search of wood. | `Setting type: Single` | `Default value: 50` |
+
+## SpectralShroud (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `GuardianWraithLevelRequirement` | The Necromancy level required to control a Guardian Wraith. | `Setting type: Int32` | `Default value: 25` |
+| `GuardianWraithDuration` | The lifetime of a Guardian Wraith. | `Setting type: Int32` | `Default value: 10` |
+| `SpectralShroudAllowed` | Whether crafting a Spectral Shroud is allowed or not. | `Setting type: Boolean` | `Default value: true` |
+| `SpectralShroudCraftingStation` | Crafting station where Spectral Shroud is available | `Setting type: CraftingTable` | `Default value: Workbench` |
+| `SpectralShroudCraftingStationLevel` | Crafting station level required to craft Spectral Shroud | `Setting type: Int32` | `Default value: 1` |
+| `SpectralShroudCraftingCosts` | Materials needed to craft Spectral Shroud. None or Blank will use Default settings. | `Setting type: String` | `Default value: Chain:5,TrollHide:10` |
+| `SpectralShroudSpawnWraith` | Whether wraiths spawn or not. | `Setting type: Boolean` | `Default value: true` |
+| `SpectralShroudSkillBonus` | How much wearing the item should raise the Necromancy level (set to 0 to have no set effect at all). | `Setting type: Int32` | `Default value: 10` |
+| `SpectralShroudWraithDelay` | How much time must pass after a wraith spawns before a new one is able to spawn. | `Setting type: Int32` | `Default value: 30` |
+| `GuardianWraithTierOneQuality` | Star Quality of tier 1 GuardianWraith minions | `Setting type: Int32` | `Default value: 1` |
+| `GuardianWraithTierTwoQuality` | Star Quality of tier 2 GuardianWraith minions | `Setting type: Int32` | `Default value: 2` |
+| `GuardianWraithTierTwoLevelReq` | Necromancy skill level required to summon Tier 2 GuardianWraith | `Setting type: Int32` | `Default value: 35` |
+| `GuardianWraithTierThreeQuality` | Star Quality of tier 3 GuardianWraith minions | `Setting type: Int32` | `Default value: 3` |
+| `GuardianWraithTierThreeLevelReq` | Necromancy skill level required to summon Tier 3 GuardianWraith | `Setting type: Int32` | `Default value: 70` |
+
+## SpiritPylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `SpiritPylonAllowed` | Whether making a Spirit Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `SpiritPylonBuildCosts` | Materials needed to build Spirit Pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:15,Wood:15,BoneFragments:15,SurtlingCore:1` |
+| `SpiritPylonSightRadius` | How far a Spirit Pylon can see enemies. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `SpiritPylonGhostDuration` | How long a Spirit Pylon's ghost persists. [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `SpiritPylonDelayBetweenGhosts` | How long a Spirit Pylon must wait before being able to spawn another ghost. [Synced with Server] | `Setting type: Single` | `Default value: 5` |
+| `SpiritPylonMaxGhosts` | The maximum number of ghosts that a Spirit Pylon can spawn. [Synced with Server] | `Setting type: Int32` | `Default value: 3` |
+
+## UndeadMinion (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Commandable` | If true, minions can be commanded individually with E (or equivalent) keybind. | `Setting type: Boolean` | `Default value: true` |
+| `RoamRange` | How far a unit is allowed to roam from its current position. | `Setting type: Single` | `Default value: 10` |
+
+## UndeadMinion (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `CleanupAfter` | Whether a minion should be cleaned up or not. | `Setting type: CleanupType` | `Default value: None` |
+| `CleanupDelay` | The delay, in seconds, after which a minion will be destroyed. It has no effect if CleanupAfter is set to None. | `Setting type: Int32` | `Default value: 300` |
+
+## Wands (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `FollowByDefault` | Whether minions will automatically be set to follow upon being created or not. | `Setting type: Boolean` | `Default value: false` |
+| `FollowDistance` | How closely a minion will follow you (0 = standing on top of you, 3 = default). | `Setting type: Single` | `Default value: 3` |
+| `RunDistance` | How close a following minion needs to be to you before it stops running and starts walking (0 = always running, 10 = default). | `Setting type: Single` | `Default value: 3` |
+
+
