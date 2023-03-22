@@ -159,7 +159,6 @@
 
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
-| `NeckroGathererShowMessages` | Whether the Neckro Gatherer talks or not. | `Setting type: Boolean` | `Default value: true` |
 | `MaxSecondsBeforeDropoff` | The maximum amount of time, in seconds, before a Neckro is forced to return whatever it is currently carrying. If set to 0, this condition is ignored. | `Setting type: Single` | `Default value: 0` |
 
 ## NeckroGatherer (Server Synced)
@@ -181,6 +180,12 @@
 | `NeckroGathererPylonBuildCosts` | Materials needed to build the pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:15,NeckTail:25,SurtlingCore:1` |
 | `NeckroGathererSpawnInterval` | How often the pylon will attempt to create a Neckro Gatherer. [Synced with Server] | `Setting type: Single` | `Default value: 60` |
 | `NeckroGathererCreationCost` | How many Neck Tails get consumed when creating a Neckro Gatherer. [Synced with Server] | `Setting type: Int32` | `Default value: 1` |
+
+## NecromancerCape (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Emblem` | The symbol on the cape of your armored minions. | `Setting type: Emblem` | `Default value: Blank` |
 
 ## NecromancerHood (Server Synced)
 
