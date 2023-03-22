@@ -15,12 +15,12 @@ Image | Name | Made at | Internal Name
 
 Image | Name | Consumes | Can Wear Armor?
 --- | --- | --- | ---
-![](img/warriorskeleton.jpg) | [Skeleton Warrior](wiki/SkeletonWarrior) | 3 BoneFragments | Yes
-![](img/skelearcher.jpg) | [Skeleton Archer](wiki/SkeletonArcher) | 3 BoneFragments  | Yes
-![](img/mageskele.jpg) | [Skeleton Mage](wiki/SkeletonMage) | 3 BoneFragments, 1 SurtlingCore  | Yes
-![](img/poisonskeleton.jpg) | [Poison Skeleton](wiki/PoisonSkeleton) | 3 BoneFragments, 1 Guck  | Yes
-![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](wiki/SkeletonWoodcutter) | 3 BoneFragments, 1 Flint | No
-![](img/skeletonminer.jpg) | [Skeleton Miner](wiki/SkeletonMiner) | 3 BoneFragments, 1 HardAntler | No
+![](img/warriorskeleton.jpg) | [Skeleton Warrior](SkeletonWarrior) | 3 BoneFragments | Yes
+![](img/skelearcher.jpg) | [Skeleton Archer](SkeletonArcher) | 3 BoneFragments  | Yes
+![](img/mageskele.jpg) | [Skeleton Mage](SkeletonMage) | 3 BoneFragments, 1 SurtlingCore  | Yes
+![](img/poisonskeleton.jpg) | [Poison Skeleton](PoisonSkeleton) | 3 BoneFragments, 1 Guck  | Yes
+![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](SkeletonWoodcutter) | 3 BoneFragments, 1 Flint | No
+![](img/skeletonminer.jpg) | [Skeleton Miner](SkeletonMiner) | 3 BoneFragments, 1 HardAntler | No
 
 ## Controls
 
