@@ -17,8 +17,8 @@ Image | Name | Made at | Internal Name
 
 Image | Name | Consumes
 --- | --- | ---
-![](img/draugrwarrior.jpg) | [Draugr Warrior](wiki/DraugrWarrior) | 3 BoneFragments, 1 Meat
-![](img/draugrarcher.jpg) | [Draugr Archer](wiki/DraugrArcher) | 3 BoneFragments, 1 Meat
+![](img/draugrwarrior.jpg) | [Draugr Warrior](DraugrWarrior) | 3 BoneFragments, 1 Meat
+![](img/draugrarcher.jpg) | [Draugr Archer](DraugrArcher) | 3 BoneFragments, 1 Meat
 
 ## Controls
 
