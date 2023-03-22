@@ -13,7 +13,7 @@ Leather | 6 | 12 | Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales
 Bronze | 24 | 35 | Bronze | Axe/Sword/Mace warrior with bronze equipment.
 Iron | 46 | 55 | Iron | Axe/Sword/Mace warrior with iron equipment.
 Black Metal | 75 | 84 | Black Metal | Axe/Sword/Mace warrior with black metal equipment. 
-Porcupine | 80 | Varies | 5 Needles | Porcupine warrior. Can wear any armor, but wields a Needle Mace.
+Porcupine | Varies | 80 | 5 Needles | Porcupine warrior. Can wear any armor, but wields a Needle Mace.
 
 ## Internal IDs
 
