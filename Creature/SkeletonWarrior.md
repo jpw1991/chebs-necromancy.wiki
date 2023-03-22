@@ -9,7 +9,10 @@ Skeleton Warriors are melee units and their weapons are dependent upon what's in
 Type | Defence | Base Damage | Requirements | Description
 --- | --- | --- | --- | ---
 Naked | 0 | 12 | Nothing | Club warrior.
-Leather | 6 | 12 | Deer Hide/Leather Scraps/Troll Hide/Wolf Pelt/Lox Pelt/Scales | Club warrior in leather armor.
+Leather | 6 | 12 | Deer Hide/Leather Scraps | Club warrior in leather armor.
+Troll Leather | 18 | 12 | Troll Hide | Club warrior in leather armor.
+Wolf Leather | 18 | 12 | Wolf Pelt | Club warrior in leather armor.
+Lox Leather | 18 | 12 | Lox Pelt | Club warrior in leather armor.
 Bronze | 24 | 35 | Bronze | Axe/Sword/Mace warrior with bronze equipment.
 Iron | 46 | 55 | Iron | Axe/Sword/Mace warrior with iron equipment.
 Black Metal | 75 | 84 | Black Metal | Axe/Sword/Mace warrior with black metal equipment. 
