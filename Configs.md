@@ -335,6 +335,16 @@
 | `SpiritPylonDelayBetweenGhosts` | How long a Spirit Pylon must wait before being able to spawn another ghost. [Synced with Server] | `Setting type: Single` | `Default value: 5` |
 | `SpiritPylonMaxGhosts` | The maximum number of ghosts that a Spirit Pylon can spawn. [Synced with Server] | `Setting type: Int32` | `Default value: 3` |
 
+## TreasurePylon
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Allowed` | Whether making a Treasure Pylon is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `BuildCosts` | Materials needed to build a Treasure Pylon. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Coins:200,Ruby:2` |
+| `SightRadius` | How far a Treasure Pylon can reach containers. [Synced with Server] | `Setting type: Single` | `Default value: 20` |
+| `UpdateInterval` | How long a Treasure Pylon waits between checking containers (lower values may negatively impact performance). [Synced with Server] | `Setting type: Single` | `Default value: 30` |
+| `ContainerWhitelist` | The containers that are sorted. Please use a comma-delimited list of prefab names. [Synced with Server] | `Setting type: String` | `Default value: piece_chest_wood` |
+
 ## UndeadMinion (Client)
 
 | Setting | Description | Type | Default Value |
