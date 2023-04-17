@@ -13,14 +13,14 @@ Image | Name | Made at | Internal Name
 
 ## Creates
 
-Image | Name | Consumes | Can Wear Armor?
---- | --- | --- | ---
-![](img/warriorskeleton.jpg) | [Skeleton Warrior](SkeletonWarrior) | 3 BoneFragments | Yes
-![](img/skelearcher.jpg) | [Skeleton Archer](SkeletonArcher) | 3 BoneFragments  | Yes
-![](img/mageskele.jpg) | [Skeleton Mage](SkeletonMage) | 3 BoneFragments, 1 SurtlingCore  | Yes
-![](img/poisonskeleton.jpg) | [Poison Skeleton](PoisonSkeleton) | 3 BoneFragments, 1 Guck  | Yes
-![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](SkeletonWoodcutter) | 3 BoneFragments, 1 Flint | No
-![](img/skeletonminer.jpg) | [Skeleton Miner](SkeletonMiner) | 3 BoneFragments, 1 HardAntler | No
+Image | Name | Consumes | Can Wear Armor? | Notes
+--- | --- | --- | --- | ---
+![](img/warriorskeleton.jpg) | [Skeleton Warrior](SkeletonWarrior) | 3 BoneFragments | Yes | 
+![](img/skelearcher.jpg) | [Skeleton Archer](SkeletonArcher) | 3 BoneFragments  | Yes | 
+![](img/mageskele.jpg) | [Skeleton Mage](SkeletonMage) | 3 BoneFragments, 1 SurtlingCore  | Yes | 
+![](img/poisonskeleton.jpg) | [Poison Skeleton](PoisonSkeleton) | 3 BoneFragments, 1 Guck  | Yes | 
+![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](SkeletonWoodcutter) | 3 BoneFragments, 1 Flint | No | Hold left shift while pressing B to make
+![](img/skeletonminer.jpg) | [Skeleton Miner](SkeletonMiner) | 3 BoneFragments, 1 HardAntler | No | Hold left shift while pressing B to make
 
 ## Controls
 
