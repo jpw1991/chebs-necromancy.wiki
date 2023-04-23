@@ -19,6 +19,7 @@ Image | Name | Consumes
 --- | --- | ---
 ![](img/draugrwarrior.jpg) | [Draugr Warrior](DraugrWarrior) | 3 BoneFragments, 1 Meat
 ![](img/draugrarcher.jpg) | [Draugr Archer](DraugrArcher) | 3 BoneFragments, 1 Meat
+![](img/battleneckro.jpg) | [Battle Neckro]() | 50 Meat
 
 ## Controls
 

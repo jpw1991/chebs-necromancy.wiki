@@ -5,7 +5,7 @@ All controls are configurable via config. By default:
 Key(s) | Effect | Description
 --- | --- | ---
 `B` | Create minion. | Creates a minion. Holding `Shift` will unlock resource consumption.
-`H` | Create archer minion. | Holding `Shift` will unlock resource consumption.
+`H` | Cycle minion type.  | Cycle minion types (eg. switch from Warrior to Archer) to be created by **B**.
 `F` | **Follow** | Nearby minions will follow (configurable range).
 `T` | **Wait** | Following minions will wait.
 `Shift+T` | **Roam** | Following minions will roam.

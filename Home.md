@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 2.5.8.
+Documentation for version 3.1.0.
 
 ## Upgrade Guide
 
@@ -17,14 +17,14 @@ Version | Requirements
 
 ## Items
 
-Image | Name
---- | ---
-![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/SkeletonWand)
-![](img/draugr_staff_icon.png) | [Draugr Wand](wiki/DraugrWand)
-![](img/chebgonaz_necromancerhood_icon.png) | [Necromancer Hood](wiki/NecromancerHood)
-![](img/chebgonaz_spectralshroud_icon.png) | [Spectral Shroud](wiki/SpectralShroud)
-![](img/chebgonaz_orbofbeckoning_icon.png) | [Orb of Beckoning](wiki/OrbOfBeckoning)
-![](img/necropack.png) | [Necromancy Backpack](wiki/NecromancyBackpack)
+Image | Name | Minions
+--- | --- | ---
+![](img/skeleton_staff_icon.png) | [Skeleton Wand](wiki/SkeletonWand) | Skeleton Warrior/Archer/Woodcutter/Miner
+![](img/draugr_staff_icon.png) | [Draugr Wand](wiki/DraugrWand) | Draugr Warrior/Archer, Battle Neckro
+![](img/chebgonaz_necromancerhood_icon.png) | [Necromancer Hood](wiki/NecromancerHood) | 
+![](img/chebgonaz_spectralshroud_icon.png) | [Spectral Shroud](wiki/SpectralShroud) | Guardian Wraith
+![](img/chebgonaz_orbofbeckoning_icon.png) | [Orb of Beckoning](wiki/OrbOfBeckoning) | Skeleton Mage, Leech
+![](img/necropack.png) | [Necromancy Backpack](wiki/NecromancyBackpack) | Guardian Wraith
 
 ## Structures
 
@@ -49,6 +49,7 @@ Image | Name | Internal ID
 ![](img/guardianwraith.jpg) | Guardian Wraith | `ChebGonaz_Wraith`
 ![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost | `ChebGonaz_SpiritPylonGhost`
 ![](img/neckro.jpg) | Neckro Gatherer | `ChebGonaz_NeckroGatherer`
+![](img/battleneckro.jpg) | Battle Neckro | `ChebGonaz_BattleNeckro`
 ![](img/bat.jpg) | Bat | `ChebGonaz_Bat`
 ![](img/draugrwarrior.jpg) | [Draugr Warrior](wiki/DraugrWarrior) | `ChebGonaz_DraugrWarrior`
 ![](img/draugrarcher.jpg) | [Draugr Archer](wiki/DraugrArcher) | `ChebGonaz_DraugrArcher`

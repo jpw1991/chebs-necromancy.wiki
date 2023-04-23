@@ -18,6 +18,24 @@
 | `BatLanternAllowed` | Whether making a bat lantern is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
 | `BatLanternBuildCosts` | Materials needed to build the bat lantern. None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: FineWood:10,Silver:5,Guck:15` |
 
+## BattleNeckroMinion (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `Allowed` | Whether this minion can be made or not. | `Setting type: Boolean` | `Default value: true` |
+| `DropOnDeath` | Whether a minion refunds anything when it dies. | `Setting type: DropType` | `Default value: JustResources` |
+| `PackDroppedItemsIntoCargoCrate` | If set to true, dropped items will be packed into a cargo crate. This means they won't sink in water, which is useful for more valuable drops like Surtling Cores and metal ingots. | `Setting type: Boolean` | `Default value: true` |
+| `MaximumBattleNeckros` | The maximum Battle Neckro allowed to be created (0 = unlimited). | `Setting type: Int32` | `Default value: 0` |
+| `MinionLimitIncrementsEveryXLevels` | Attention: has no effect if minion limits are off. Increases player's maximum minion count by 1 every X levels. For example, if the limit is 3 draugr and this is set to 10, then at level 10 Necromancy the player can have 4 minions. Then 5 at level 20, and so on. | `Setting type: Int32` | `Default value: 10` |
+| `BaseHP` | How much HP a Battle Neckro has before level scaling. | `Setting type: Single` | `Default value: 800` |
+| `BonusHPPerNecromancyLevel` | How much extra HP a Battle Neckro gets per Necromancy level. | `Setting type: Single` | `Default value: 2.5` |
+| `MeatRequired` | How much meat is required to make a Battle Neckro. | `Setting type: Int32` | `Default value: 50` |
+| `TierOneQuality` | Star Quality of tier 1 minions | `Setting type: Int32` | `Default value: 1` |
+| `TierTwoQuality` | Star Quality of tier 2  minions | `Setting type: Int32` | `Default value: 2` |
+| `TierTwoLevelReq` | Necromancy skill level required to summon Tier 2 | `Setting type: Int32` | `Default value: 50` |
+| `TierThreeQuality` | Star Quality of tier 3 minions | `Setting type: Int32` | `Default value: 3` |
+| `TierThreeLevelReq` | Necromancy skill level required to summon Tier 3 | `Setting type: Int32` | `Default value: 75` |
+
 ## DraugrMinion (Server Synced)
 
 | Setting | Description | Type | Default Value |
@@ -105,8 +123,8 @@
 | ------- | ----------- | ---- | ------------- |
 | `ChebGonaz_SkeletonWandCreateMinion` | The key to create a warrior minion with. | `Setting type: KeyCode` | `Default value: B` |
 | `ChebGonaz_SkeletonWandCreateMinionGamepad` | The key to gamepad button to create a warrior minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
-| `ChebGonaz_SkeletonWandCreateArcher` | The key to create an archer minion with. | `Setting type: KeyCode` | `Default value: H` |
-| `ChebGonaz_SkeletonWandCreateArcherGamepad` | The key to gamepad button to create an archer minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_SkeletonWandNextMinion` | The key to cycle minion types. | `Setting type: KeyCode` | `Default value: H` |
+| `ChebGonaz_SkeletonWandNextMinionGamepad` | The key to gamepad button to cycle minion types. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
 | `ChebGonaz_SkeletonWandFollow` | The key to tell minions to follow. | `Setting type: KeyCode` | `Default value: F` |
 | `ChebGonaz_SkeletonWandFollowGamepad` | The gamepad button to tell minions to follow. | `Setting type: GamepadButton` | `Default value: ButtonWest` |
 | `ChebGonaz_SkeletonWandWait` | The key to tell minions to wait. | `Setting type: KeyCode` | `Default value: T` |
@@ -116,8 +134,8 @@
 | `ChebGonaz_SkeletonWandUnlockExtraResourceConsumption` | The key to permit consumption of additional resources when creating the minion eg. iron to make an armored skeleton. | `Setting type: KeyCode` | `Default value: LeftShift` |
 | `ChebGonaz_DraugrWandCreateMinion` | The key to create a warrior minion with. | `Setting type: KeyCode` | `Default value: B` |
 | `ChebGonaz_DraugrWandCreateMinionGamepad` | The key to gamepad button to create a warrior minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
-| `ChebGonaz_DraugrWandCreateArcher` | The key to create an archer minion with. | `Setting type: KeyCode` | `Default value: H` |
-| `ChebGonaz_DraugrWandCreateArcherGamepad` | The key to gamepad button to create an archer minion with. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
+| `ChebGonaz_DraugrWandNextMinion` | The key to cycle minion types. | `Setting type: KeyCode` | `Default value: H` |
+| `ChebGonaz_DraugrWandNextMinionGamepad` | The key to gamepad button to cycle minion types. | `Setting type: GamepadButton` | `Default value: ButtonSouth` |
 | `ChebGonaz_DraugrWandFollow` | The key to tell minions to follow. | `Setting type: KeyCode` | `Default value: F` |
 | `ChebGonaz_DraugrWandFollowGamepad` | The gamepad button to tell minions to follow. | `Setting type: GamepadButton` | `Default value: ButtonWest` |
 | `ChebGonaz_DraugrWandWait` | The key to tell minions to wait. | `Setting type: KeyCode` | `Default value: T` |
@@ -171,6 +189,7 @@
 | `NeckroGathererUpdateDelay` | The delay, in seconds, between item searching & pickup attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
 | `NeckroGathererPickupDelay` | The Neckro won't pick up items immediately upon seeing them. Rather, it will make note of them and pick them up if they're still on the ground after this delay. | `Setting type: Single` | `Default value: 10` |
 | `NeckroGathererPickupDistance` | How close a Neckro needs to be to an item to pick it up. | `Setting type: Single` | `Default value: 5` |
+| `ContainerWhitelist` | The containers that are considered dropoff points. Please use a comma-delimited list of prefab names. | `Setting type: String` | `Default value: piece_chest_wood` |
 
 ## NeckroGathererPylon
 
@@ -241,6 +260,7 @@
 | `FuelConsumedPerPointOfDamage` | How much fuel is consumed per point of damage. For example at 0.01 it will cost 1 fuel per 100 points of damage healed. [Synced with Server] | `Setting type: Single` | `Default value: 0.01` |
 | `RepairWoodWhen` | How low a wooden structure's health must drop in order for it to be repaired. Set to 0 to repair regardless of damage. [Synced with Server] | `Setting type: Single` | `Default value: 0.25` |
 | `RepairOtherWhen` | How low a non-wood structure's health must drop in order for it to be repaired. Set to 0 to repair regardless of damage. [Synced with Server] | `Setting type: Single` | `Default value: 0` |
+| `AlwaysRepair` | These prefabs are always repaired no matter their damage and ignore the RepairWoodWhen/RepairOtherWhen thresholds. This is good for defensive things like stakes which should always be kept at maximum health. Please use a comma-delimited list of prefab names. [Synced with Server] | `Setting type: String` | `Default value: piece_sharpstakes,piece_dvergr_sharpstakes` |
 | `Fuels` | The items that are consumed as fuel when repairing. Please use a comma-delimited list of prefab names. [Synced with Server] | `Setting type: String` | `Default value: Resin,GreydwarfEye,Pukeberries` |
 
 ## SkeletonMiner (Server Synced)
@@ -248,9 +268,8 @@
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
 | `ToolTier` | The tier of the skeleton's tool: 0 (deerbone), 1 (bronze), 2 (iron), 3 (black metal). | `Setting type: Int32` | `Default value: 3` |
-| `SkeletonMinerUpdateDelay` | The delay, in seconds, between wood searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
-| `LookRadius` | How far it can see wood. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
-| `RoamRange` | How far it will randomly run to in search of wood. | `Setting type: Single` | `Default value: 50` |
+| `SkeletonMinerUpdateDelay` | The delay, in seconds, between rock/ore searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
+| `LookRadius` | How far it can see rock/ore. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
 | `RockInternalIDsList` | The types of rock the miner will attempt to mine. Internal IDs only. | `Setting type: String` | `Default value: rock1_mistlands,rock1_mountain,rock1_mountain_frac,rock2_heath,rock2_heath_frac,rock2_mountain,rock2_mountain_frac,Rock_3,Rock_3_frac,rock3_mountain,rock3_mountain_frac,rock3_silver,rock3_silver_frac,Rock_4,Rock_4_plains,rock4_coast,rock4_coast_frac,rock4_copper,rock4_copper_frac,rock4_forest,rock4_forest_frac,rock4_heath,rock4_heath_frac,Rock_7,Rock_destructible,rock_mistlands1,rock_mistlands1_frac,rock_mistlands2,RockDolmen_1,RockDolmen_2,RockDolmen_3,silvervein,silvervein_frac,MineRock_Tin,MineRock_Obsidian` |
 
 ## SkeletonMinion (Server Synced)
@@ -280,7 +299,7 @@
 | `SkeletonWandCraftingStation` | Crafting station where Skeleton Wand is available | `Setting type: CraftingTable` | `Default value: Workbench` |
 | `SkeletonWandCraftingStationLevel` | Crafting station level required to craft Skeleton Wand | `Setting type: Int32` | `Default value: 1` |
 | `SkeletonWandCraftingCosts` | Materials needed to craft Skeleton Wand. None or Blank will use Default settings. | `Setting type: String` | `Default value: Wood:5,Stone:1` |
-| `SkeletonsAllowed` | If false, skeletons aren't loaded at all and can't be summoned. | `Setting type: Boolean` | `Default value: true` |
+| `SkeletonsAllowed` | If false, skeletons can't be summoned. | `Setting type: Boolean` | `Default value: true` |
 | `BoneFragmentsRequired` | The amount of Bone Fragments required to craft a skeleton. | `Setting type: Int32` | `Default value: 6` |
 | `SkeletonBaseHealth` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 20` |
 | `SkeletonHealthMultiplier` | HP = BaseHealth + NecromancyLevel * HealthMultiplier | `Setting type: Single` | `Default value: 1.25` |
@@ -303,7 +322,6 @@
 | `ToolTier` | The tier of the skeleton's tool: 0 (stone), 1 (flint), 2 (bronze), 3 (iron) or 4 (black metal). | `Setting type: Int32` | `Default value: 3` |
 | `SkeletonWoodcutterUpdateDelay` | The delay, in seconds, between wood searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
 | `LookRadius` | How far it can see wood. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
-| `RoamRange` | How far it will randomly run to in search of wood. | `Setting type: Single` | `Default value: 50` |
 
 ## SpectralShroud (Server Synced)
 
@@ -366,5 +384,12 @@
 | `FollowByDefault` | Whether minions will automatically be set to follow upon being created or not. | `Setting type: Boolean` | `Default value: false` |
 | `FollowDistance` | How closely a minion will follow you (0 = standing on top of you, 3 = default). | `Setting type: Single` | `Default value: 3` |
 | `RunDistance` | How close a following minion needs to be to you before it stops running and starts walking (0 = always running, 10 = default). | `Setting type: Single` | `Default value: 3` |
+
+## Wands (Server Synced)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `TeleportCooldown` | How long a player must wait before being able to teleport minions again (0 for no cooldown). | `Setting type: Single` | `Default value: 5` |
+| `TeleportDurabilityCost` | How much damage a wand receives from being used to teleport minions with (0 for no damage). | `Setting type: Single` | `Default value: 0` |
 
 
