@@ -1,5 +1,9 @@
 # Controls
 
+**Turn keyhints on so you can see the commands properly.**
+
+---
+
 All controls are configurable via config. By default:
 
 Key(s) | Effect | Description
