@@ -15,11 +15,11 @@ Image | Name | Made at | Internal Name
 
 ## Creates
 
-Image | Name | Consumes
---- | --- | ---
-![](img/draugrwarrior.jpg) | [Draugr Warrior](DraugrWarrior) | 6 BoneFragments, 1 Meat
-![](img/draugrarcher.jpg) | [Draugr Archer](DraugrArcher) | 6 BoneFragments, 1 Meat, 10 Wood/Bronze/Iron/Fire/Frost/Poison/Silver Arrows
-![](img/battleneckro.jpg) | [Battle Neckro]() | 50 Meat
+Image | Name | Consumes | Can wear armor?
+--- | --- | --- | ---
+![](img/draugrwarrior.jpg) | [Draugr Warrior](DraugrWarrior) | 6 BoneFragments, 1 Meat | Yes
+![](img/draugrarcher.jpg) | [Draugr Archer](DraugrArcher) | 6 BoneFragments, 1 Meat, 10 Wood/Bronze/Iron/Fire/Frost/Poison/Silver Arrows | Yes
+![](img/battleneckro.jpg) | [Battle Neckro]() | 50 Meat | No
 
 ## Controls
 
