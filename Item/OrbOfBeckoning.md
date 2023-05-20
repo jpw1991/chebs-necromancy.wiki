@@ -26,7 +26,7 @@ Image | Name | Made at | Internal Name
 
 Image | Name | Consumes | Can Wear Armor?
 --- | --- | --- | ---
-![](img/mageskeleton.jpg) | [Skeleton Mage](wiki/SkeletonMage) | 3 BoneFragments, 1 Surtling core, 1 Ingot (Bronze/Iron/Blackmetal) | Yes
+![](img/mageskeleton.jpg) | [Skeleton Mage](wiki/SkeletonMage) | 6 BoneFragments, 1 Surtling core, 1 Ingot (Bronze/Iron/Blackmetal) | Yes
 ![](img/leech.jpg) | [Leech](wiki/SkeletonArcher) | 2 Bloodbags, 2 Entrails  | No
 
 ## Controls
