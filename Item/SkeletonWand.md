@@ -17,9 +17,9 @@ Image | Name | Consumes | Can Wear Armor? | Notes
 --- | --- | --- | --- | ---
 ![](img/warriorskeleton.jpg) | [Skeleton Warrior](SkeletonWarrior) | 6 BoneFragments | Yes | 
 ![](img/skelearcher.jpg) | [Skeleton Archer](SkeletonArcher) | 6 BoneFragments  | Yes | 
-![](img/poisonskeleton.jpg) | [Poison Skeleton](PoisonSkeleton) | 6 BoneFragments, 1 Guck  | Yes | 
-![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](SkeletonWoodcutter) | 6 BoneFragments, 1 Flint | No | Hold left shift while pressing B to make
-![](img/skeletonminer.jpg) | [Skeleton Miner](SkeletonMiner) | 6 BoneFragments, 1 HardAntler | No | Hold left shift while pressing B to make
+![](img/poisonskeleton.jpg) | [Poison Skeleton](PoisonSkeleton) | 6 BoneFragments, 1 Guck  | Yes | Requires a higher necromancy level eg. 50
+![](img/skeletonwoodcutter.jpg) | [Skeleton Woodcutter](SkeletonWoodcutter) | 6 BoneFragments, 1 Flint | No | 
+![](img/skeletonminer.jpg) | [Skeleton Miner](SkeletonMiner) | 6 BoneFragments, 1 HardAntler | No | 
 
 ## Controls
 
