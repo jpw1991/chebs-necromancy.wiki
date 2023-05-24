@@ -6,6 +6,7 @@ Documentation for version 3.1.0.
 
 From | To | Help
 --- | --- | ---
+3.2.0 | 3.3.0 | [Guide](wiki/Upgrading-from-3.2.0-to-3.3.1)
 1.6.0 | 1.7.0 | [Guide](wiki/Upgrade_1.6.0_to_1.7.0)
 
 ### Requirements
