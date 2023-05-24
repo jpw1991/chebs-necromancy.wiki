@@ -11,3 +11,5 @@ Just take everything out of them and put them somewhere else before upgrading, t
 ## Check your config settings
 
 I have completely overhauled the config settings to permit completely custom creation options. For example if you want your skeletons to cost blueberries instead of bones, you can do that now. More details [here](https://github.com/jpw1991/chebs-necromancy/wiki/Configs#330-minion-cost-rules).
+
+I recommend deleting your existing config file and going over it again.
