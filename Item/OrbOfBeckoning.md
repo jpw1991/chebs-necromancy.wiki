@@ -1,6 +1,6 @@
 # Orb of Beckoning
 
-Minions will follow this orb wherever you throw it. It also creatures mages and leeches.
+Minions will follow this orb wherever you throw it. It also creates mages and leeches.
 
 Image | Name | Made at | Internal Name
 --- | --- | --- | ---
