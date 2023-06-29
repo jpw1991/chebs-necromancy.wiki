@@ -40,8 +40,11 @@ By default, it attempts to harvest the following `Pickable`s (harvestable things
 - `Pickable_Thistle`
 - `Pickable_Turnip`
 
-If you're crazy or curious, a complete list of all vanilla `Pickable`s is here and theoretically the pylon can pick all of them:
+If you're crazy or curious, an (almost) complete list of all vanilla `Pickable`s is here and theoretically the pylon can pick all of them:
 
+- `BlueberryBush`
+- `RaspberryBush`
+- `CloudberryBush`
 - `Pickable_Barley`
 - `Pickable_Barley_Wild`
 - `Pickable_BlackCoreStand`
