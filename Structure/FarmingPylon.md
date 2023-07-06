@@ -95,3 +95,19 @@ If you're crazy or curious, an (almost) complete list of all vanilla `Pickable`s
 - `Pickable_Thistle`
 - `Pickable_Tin`
 - `Pickable_Turnip`
+
+## Valharvest IDs
+
+I am sometimes asked about how to get the farming pylon to work on [Valharvest](https://valheim.thunderstore.io/package/Frenvius/Valharvest/) stuff. If you do some digging, you can find the IDs for the Valharvest things tucked away inside the [plants.json](https://github.com/Frenvius/Valharvest/blob/master/JotunnModStub/Configs/plants.json) file:
+
+- `apple_tree`
+- `Pickable_Pepper`
+- `Pickable_garlic_wild`
+- `Pickable_Rice_wild`
+- `Pickable_garlic`
+- `Pickable_Rice`
+- `Pickable_Tomato`
+- `Pickable_Potato`
+- `Pickable_Pumpkin`
+- `sapling_pepper`
+- `sapling_tomato`
