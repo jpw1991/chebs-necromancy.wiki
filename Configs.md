@@ -90,6 +90,12 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | ------- | ----------- | ---- | ------------- |
 | `ItemsCost` | The items that are consumed when creating a minion. Please use a comma-delimited list of prefab names with a : and integer for amount. Alternative items can be specified with a | eg. Wood|Coal:5 to mean wood and/or coal. [Synced with Server] | `Setting type: String` | `Default value: BoneFragments:6,RawMeat|DeerMeat|WolfMeat|LoxMeat|SerpentMeat|HareMeat|BugMeat|ChickenMeat:2,ArrowIron:10` |
 
+## DraugrMinion (Client)
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `IdleSoundsEnabled` | Set to false to make the draugr quiet. | `Setting type: Boolean` | `Default value: true` |
+
 ## DraugrMinion (Server Synced)
 
 | Setting | Description | Type | Default Value |
@@ -143,6 +149,7 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
 | `RadeonFriendly` | ONLY set this to true if you have graphical issues with the mod. It will disable all particle effects for the mod's prefabs which seem to give users with Radeon cards trouble for unknown reasons. If you have problems with lag it might also help to switchthis setting on. | `Setting type: Boolean` | `Default value: false` |
+| `NoWraithSmoke` | Set this to true if you want to disable smoke on the wraith. | `Setting type: Boolean` | `Default value: false` |
 
 ## General (Server Synced)
 
