@@ -49,7 +49,7 @@ Image | Name | Internal ID
 ![](img/poisonskeleton.jpg) | [Poison Skeleton](wiki/PoisonSkeleton) | `ChebGonaz_PoisonSkeleton`, `ChebGonaz_PoisonSkeleton2`, `ChebGonaz_PoisonSkeleton3`
 ![](img/guardianwraith.jpg) | Guardian Wraith | `ChebGonaz_Wraith`
 ![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost | `ChebGonaz_SpiritPylonGhost`
-![](img/neckro.jpg) | Neckro Gatherer | `ChebGonaz_NeckroGatherer`
+![](img/neckro.jpg) | [Neckro Gatherer](wiki/NeckroGatherer) | `ChebGonaz_NeckroGatherer`
 ![](img/battleneckro.jpg) | Battle Neckro | `ChebGonaz_BattleNeckro`
 ![](img/bat.jpg) | Bat | `ChebGonaz_Bat`
 ![](img/draugrwarrior.jpg) | [Draugr Warrior](wiki/DraugrWarrior) | `ChebGonaz_DraugrWarrior`
