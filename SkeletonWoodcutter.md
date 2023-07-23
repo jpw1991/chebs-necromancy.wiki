@@ -1,4 +1,4 @@
-# Leech
+# Skeleton Woodcutter
 
 ![](img/skeletonwoodcutter.jpg)
 
