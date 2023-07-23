@@ -14,4 +14,4 @@ This demonstrates how they should behave.
 
 Type | Internal ID | Equipment IDs
 --- | --- | ---
-Leech |`ChebGonaz_SkeletonWoodcutter` | `ChebGonaz_SkeletonWoodAxe`
+Skeleton Woodcutter |`ChebGonaz_SkeletonWoodcutter` | `ChebGonaz_SkeletonWoodAxe`
