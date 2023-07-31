@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 3.6.1.
+Documentation for version 4.1.0.
 
 ## Upgrade Guide
 
@@ -38,6 +38,7 @@ Image | Name
 ![](img/chebgonaz_farmingpylon_icon.png) | [Farming Pylon](wiki/FarmingPylon)
 ![](img/chebgonaz_repairpylon_icon.png) | [Repair Pylon](wiki/RepairPylon)
 ![](img/chebgonaz_treasurepylon_icon.png) | [Treasure Pylon](wiki/TreasurePylon)
+![](img/chebgonaz_phylactery_icon.png) | [Phylactery](wiki/Phylactery)
 
 ## Creatures
 
