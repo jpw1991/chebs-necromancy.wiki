@@ -1,5 +1,7 @@
 # Phylactery
 
+[![Phylactery](https://img.youtube.com/vi/koD0qSW8FYE/0.jpg)](https://youtu.be/koD0qSW8FYE "Phylactery")
+
 Image | Name | Made with | Internal Name
 --- | --- | --- | ---
 ![](img/chebgonaz_phylactery_icon.png) | Phylactery | Hammer | `ChebGonaz_Phylactery`
