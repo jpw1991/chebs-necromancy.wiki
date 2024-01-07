@@ -4,7 +4,7 @@ PvP is possible since 4.5.0.
 
 To participate in PvP:
 
-1. Have your admin set `PvPEnabled` to true on the server
+1. Have your admin set `PvPEnabled` to true on the server (in the configuration settings for the mod -> General (Server Synced)).
 2. Players can use the console commands to configure their settings.
 
 ## PvP Commands
