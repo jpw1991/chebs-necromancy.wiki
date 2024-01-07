@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 4.1.0.
+Documentation for version 4.5.0.
 
 ## Upgrade Guide
 
@@ -13,6 +13,7 @@ From | To | Help
 
 Version | Requirements
 --- | ---
+`4.5.0` | Jotunn 2.16.1, BepInEx 5.4.2202
 `2.3.10 and above` | Jotunn 2.11.0, BepInEx 5.4.2100
 `older` | Jotunn 2.10.4, BepInEx 5.4.1901
 
