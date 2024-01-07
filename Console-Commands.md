@@ -13,10 +13,4 @@ No | `chebgonaz_summonallminions` | | Summons all minions that belong to the pla
 
 ## PvP Commands
 
-These commands can be used by clients to tell the server who their minions should be friendly/hostile to.
-
-Command | Arguments | Description
---- | --- | ---
-`chebgonaz_pvp_friend_list` | | Lists your current allies.
-`chebgonaz_pvp_friend_add` | `[name] ...` | Add an ally. More than one can be registered at once eg. `chebgonaz_pvp_friend_add Jane John Moe`
-`chebgonaz_pvp_friend_remove` | `[name] ...` | Remove an ally. More than one can be removed at once eg. `chebgonaz_pvp_friend_remove Jane John Moe`
+These commands can be used by clients to tell the server who their minions should be friendly/hostile to. See the [PvP](https://github.com/jpw1991/chebs-necromancy/wiki/PvP) page for more details.
