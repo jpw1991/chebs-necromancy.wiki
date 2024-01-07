@@ -2,20 +2,9 @@
 
 Documentation for version 4.5.0.
 
-## Upgrade Guide
+## PvP
 
-From | To | Help
---- | --- | ---
-3.2.0 | 3.3.0 | [Guide](wiki/Upgrading-from-3.2.0-to-3.3.1)
-1.6.0 | 1.7.0 | [Guide](wiki/Upgrade_1.6.0_to_1.7.0)
-
-### Requirements
-
-Version | Requirements
---- | ---
-`4.5.0` | Jotunn 2.16.1, BepInEx 5.4.2202
-`2.3.10 and above` | Jotunn 2.11.0, BepInEx 5.4.2100
-`older` | Jotunn 2.10.4, BepInEx 5.4.1901
+Please see the [PvP](https://github.com/jpw1991/chebs-necromancy/wiki/PvP) page for details.
 
 ## Items
 
