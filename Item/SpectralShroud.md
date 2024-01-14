@@ -11,7 +11,7 @@ Image | Name | Made at | Internal Name
 
 ## Description
 
-The Spectral Shroud is identical to a Troll Hide Cape in all ways except that it looks cool, billows black smoke, and it raises your Necromancy Level by 10 and raises your carrying capacity by 25.
+The Spectral Shroud is identical to a Troll Hide Cape in most ways (eg. defensive values) except that it looks cool, billows black smoke, and it raises your Necromancy Level by 10 and raises your carrying capacity by 25.
 
 ## Special Function
 
