@@ -11,4 +11,4 @@ Image | Name | Made at | Internal Name
 
 **Description**
 
-The Necromancer Hood is identical to a Troll Hood in all ways except that it looks cool and it raises your Necromancy Level by 10 and raises your carrying capacity by 25.
+The Necromancer Hood is similar to the Troll Hood in most ways (eg. defensive values) except that it looks cool and it raises your Necromancy Level by 10 and raises your carrying capacity by 25.
