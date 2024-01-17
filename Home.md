@@ -1,10 +1,14 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 4.5.0.
+Documentation for version 4.6.0.
 
 ## PvP
 
-Please see the [PvP](https://github.com/jpw1991/chebs-necromancy/wiki/PvP) page for details.
+Please see the [PvP](wiki/PvP) page for details.
+
+## Appearance Customization
+
+You can change the [eye color and cape symbols](wiki/Appearance-Customization) of your minions.
 
 ## Items
 

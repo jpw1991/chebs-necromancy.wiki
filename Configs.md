@@ -148,6 +148,7 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
+| `HeavyLogging` | Switch on to fill the logs with excessive logging to assist with debugging. | `Setting type: Boolean` | `Default value: false` |
 | `RadeonFriendly` | ONLY set this to true if you have graphical issues with the mod. It will disable all particle effects for the mod's prefabs which seem to give users with Radeon cards trouble for unknown reasons. If you have problems with lag it might also help to switchthis setting on. | `Setting type: Boolean` | `Default value: false` |
 | `NoWraithSmoke` | Set this to true if you want to disable smoke on the wraith. | `Setting type: Boolean` | `Default value: false` |
 
@@ -155,6 +156,7 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
+| `PvPAllowed` | Whether minions will target and attack other players and their minions. | `Setting type: Boolean` | `Default value: false` |
 | `BoneFragmentsDroppedAmountMin` | The minimum amount of bones dropped by creatures. | `Setting type: Int32` | `Default value: 1` |
 | `BoneFragmentsDroppedAmountMax` | The maximum amount of bones dropped by creatures. | `Setting type: Int32` | `Default value: 3` |
 | `BoneFragmentsDroppedChance` | The chance of bones dropped by creatures (0 = 0%, 1 = 100%). | `Setting type: Single` | `Default value: 0.25` |
@@ -238,7 +240,6 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
-| `NeckroGathererAllowed` | Whether the Neckro Gatherer is allowed or not. | `Setting type: Boolean` | `Default value: true` |
 | `NeckroGathererLookRadius` | The radius in which the Neckro Gatherer can see items from. | `Setting type: Single` | `Default value: 500` |
 | `NeckroGathererDropoffPointRadius` | The radius in which the Neckro Gatherer looks for a container to store its load in. | `Setting type: Single` | `Default value: 1000` |
 | `NeckroGathererUpdateDelay` | The delay, in seconds, between item searching & pickup attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
@@ -271,14 +272,6 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | `NecromancerHoodCraftingCosts` | Materials needed to craft Necromancer Hood. None or Blank will use Default settings. | `Setting type: String` | `Default value: WitheredBone:2,TrollHide:5` |
 | `NecromancerHoodSkillBonus` | How much wearing the item should raise the Necromancy level (set to 0 to have no set effect at all). | `Setting type: Int32` | `Default value: 10` |
 
-## NecroNeckGatherer (Server Synced)
-
-| Setting | Description | Type | Default Value |
-| ------- | ----------- | ---- | ------------- |
-| `LargeCargoCrateAllowed` | Disallowing this will cause the ChebGonaz_LargeCargoCrate to not be loaded. Attention: it is essential for the correct functioning of the NecroNeck Gatherer minion. | `Setting type: Boolean` | `Default value: true` |
-| `LargeCargoCrateHeight` | Container slots = containerHeight * containerWidth = 5*5 = 25 | `Setting type: Int32` | `Default value: 2` |
-| `LargeCargoCrateWidth` | Container slots = containerHeight * containerWidth = 5*5 = 25 | `Setting type: Int32` | `Default value: 2` |
-
 ## OrbOfBeckoning (Server Synced)
 
 | Setting | Description | Type | Default Value |
@@ -287,6 +280,14 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | `OrbOfBeckoningCraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: Workbench` |
 | `OrbOfBeckoningCraftingStationLevel` | Crafting station level required to craft. | `Setting type: Int32` | `Default value: 1` |
 | `OrbOfBeckoningCraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Crystal:5,SurtlingCore:5,Tar:25` |
+
+## Phylactery
+
+| Setting | Description | Type | Default Value |
+| ------- | ----------- | ---- | ------------- |
+| `PhylacteryAllowed` | Whether making a Phylactery  is allowed or not. [Synced with Server] | `Setting type: Boolean` | `Default value: true` |
+| `PhylacteryBuildCosts` | Materials needed to build a Phylactery . None or Blank will use Default settings. Format: <Prefab1>:<quantity>[[,<PreFab2>:<quantity>], ...] [Synced with Server] | `Setting type: String` | `Default value: Stone:100,Coal:100` |
+| `Fuel` | The prefab name that is consumed as fuel. | `Setting type: String` | `Default value: DragonEgg` |
 
 ## PoisonSkeleton (Server Synced)
 
@@ -378,6 +379,10 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | `LookRadius` | How far it can see rock/ore. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
 | `RockInternalIDsList` | The types of rock the miner will attempt to mine. Internal IDs only. | `Setting type: String` | `Default value: rock1_mistlands,rock1_mountain,rock1_mountain_frac,rock2_heath,rock2_heath_frac,rock2_mountain,rock2_mountain_frac,Rock_3,Rock_3_frac,rock3_mountain,rock3_mountain_frac,rock3_silver,rock3_silver_frac,Rock_4,Rock_4_plains,rock4_coast,rock4_coast_frac,rock4_copper,rock4_copper_frac,rock4_forest,rock4_forest_frac,rock4_heath,rock4_heath_frac,Rock_7,Rock_destructible,rock_mistlands1,rock_mistlands1_frac,rock_mistlands2,RockDolmen_1,RockDolmen_2,RockDolmen_3,silvervein,silvervein_frac,MineRock_Tin,MineRock_Obsidian` |
 | `ItemsCost` | The items that are consumed when creating a minion. Please use a comma-delimited list of prefab names with a : and integer for amount. Alternative items can be specified with a | eg. Wood|Coal:5 to mean wood and/or coal. [Synced with Server] | `Setting type: String` | `Default value: BoneFragments:6,HardAntler:1` |
+| `ToolDamage` | Damage dealt by the worker's tool to stuff it's harvesting. | `Setting type: Single` | `Default value: 6` |
+| `ToolTier` | Worker's tool tier (determines what stuff it can mine/harvest). | `Setting type: Int16` | `Default value: 2` |
+| `ChatInterval` | The delay, in seconds, between worker updates. Set to 0 for no chatting. | `Setting type: Single` | `Default value: 6` |
+| `ChatDistance` | How close a player must be for the worker to speak. | `Setting type: Single` | `Default value: 6` |
 
 ## SkeletonMinion (Server Synced)
 
@@ -427,6 +432,10 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | `SkeletonWoodcutterUpdateDelay` | The delay, in seconds, between wood searching attempts. Attention: small values may impact performance. | `Setting type: Single` | `Default value: 6` |
 | `LookRadius` | How far it can see wood. High values may damage performance. | `Setting type: Single` | `Default value: 50` |
 | `ItemsCost` | The items that are consumed when creating a minion. Please use a comma-delimited list of prefab names with a : and integer for amount. Alternative items can be specified with a | eg. Wood|Coal:5 to mean wood and/or coal. [Synced with Server] | `Setting type: String` | `Default value: BoneFragments:6,Flint:1` |
+| `ToolDamage` | Damage dealt by the worker's tool to stuff it's harvesting. | `Setting type: Single` | `Default value: 6` |
+| `ToolTier` | Worker's tool tier (determines what stuff it can mine/harvest). | `Setting type: Int16` | `Default value: 2` |
+| `ChatInterval` | The delay, in seconds, between worker updates. Set to 0 for no chatting. | `Setting type: Single` | `Default value: 6` |
+| `ChatDistance` | How close a player must be for the worker to speak. | `Setting type: Single` | `Default value: 6` |
 
 ## SpectralShroud (Server Synced)
 
@@ -474,6 +483,7 @@ Item must be the prefab name (internal ID as listed on wiki pages).
 | ------- | ----------- | ---- | ------------- |
 | `Commandable` | If true, minions can be commanded individually with E (or equivalent) keybind. | `Setting type: Boolean` | `Default value: true` |
 | `RoamRange` | How far a unit is allowed to roam from its current position. | `Setting type: Single` | `Default value: 10` |
+| `EyeColor` | The eye color of your minions. | `Setting type: EyeColor` | `Default value: Blue` |
 
 ## UndeadMinion (Server Synced)
 
