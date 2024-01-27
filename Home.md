@@ -41,6 +41,7 @@ Image | Name | Internal ID
 ![](img/warriorskeleton.jpg) | [Skeleton Warrior](wiki/SkeletonWarrior) | `ChebGonaz_SkeletonWarrior`, `ChebGonaz_SkeletonWarriorTier2`, `ChebGonaz_SkeletonWarriorTier3`
 ![](img/skelearcher.jpg) | [Skeleton Archer](wiki/SkeletonArcher) | `ChebGonaz_SkeletonArcher`, `ChebGonaz_SkeletonArcherTier2`, `ChebGonaz_SkeletonArcherTier3`
 ![](img/mageskele.jpg) | [Skeleton Mage](wiki/SkeletonMage) | `ChebGonaz_SkeletonMage`, `ChebGonaz_SkeletonMageTier2`, `ChebGonaz_SkeletonMageTier3`
+![](img/priest.jpg) | Skeleton Priest | `ChebGonaz_SkeletonPriest`, `ChebGonaz_SkeletonPriestTier2`, `ChebGonaz_SkeletonPriestTier3`
 ![](img/poisonskeleton.jpg) | [Poison Skeleton](wiki/PoisonSkeleton) | `ChebGonaz_PoisonSkeleton`, `ChebGonaz_PoisonSkeleton2`, `ChebGonaz_PoisonSkeleton3`
 ![](img/guardianwraith.jpg) | Guardian Wraith | `ChebGonaz_Wraith`
 ![](img/spiritpylonghost.jpg) | Spirit Pylon Ghost | `ChebGonaz_SpiritPylonGhost`
