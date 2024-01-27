@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Necromancy wiki!
 
-Documentation for version 4.6.0.
+Documentation for version 4.9.1.
 
 ## PvP
 
@@ -8,7 +8,7 @@ Please see the [PvP](wiki/PvP) page for details.
 
 ## Appearance Customization
 
-You can change the [eye color and cape symbols](wiki/Appearance-Customization) of your minions.
+You can change the [eye color, bone color, and cape symbols](wiki/Appearance-Customization) of your minions.
 
 ## Items
 
